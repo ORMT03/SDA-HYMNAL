@@ -43,6 +43,13 @@ self.addEventListener('fetch', event => {
  if (url.searchParams.has('offline-update') || url.pathname === `${base.pathname}release.json` || url.pathname.startsWith(`${base.pathname}releases/`)) {
   event.respondWith(fetch(event.request, {cache:'no-store'})); return;
  }
+ // Optional Spanish score images are served only from the committed offline snapshot.
+ const scoreImage=url.origin===base.origin&&url.pathname.startsWith(new URL('../src/Hymnal.XF/Resources/Assets/MusicSheets/',base).pathname);
+ if(scoreImage){event.respondWith((async()=>{
+  const state=await(await caches.open(config.stateCache)).match(stateURL);
+  if(state){const installed=await state.json();const file=installed.files.find(e=>e.kind==='fallback_image'&&absolute(e.path)===url.href);if(file){const saved=await(await caches.open(config.contentCache)).match(blobURL(file.sha256));if(saved&&saved.headers.get('X-Hymnal-SHA256')===file.sha256)return saved;}}
+  return fetch(event.request,{cache:'no-store'});
+ })());return;}
  if (event.request.destination === 'image' && !url.pathname.startsWith(`${base.pathname}icons/`)) {
   event.respondWith(fetch(event.request, {cache:'no-store'})); return;
  }

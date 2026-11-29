@@ -401,3 +401,6 @@ body.sticky-search.search-pinned #search-row{width:100%;max-width:none;margin-le
 #song-list li.collection-divider,#song-list li.collection-divider:hover{list-style:none;box-shadow:none;background:transparent;border:0;border-top:1px solid var(--ui-border);border-radius:0;margin:28px 12px 12px;padding:14px 8px 0;text-align:left;cursor:default}
 #song-list .collection-divider:first-child{margin-top:8px}
 #song-list .collection-divider h2{margin:0;font-size:1rem;font-weight:600;color:var(--ui-muted)}
+
+/* Offline collection choices */
+#offline-collections{display:grid;gap:10px;margin:12px 0 18px}#offline-collections label{display:flex;align-items:center;gap:8px;margin:0}#offline-collections input{width:auto;flex:none}#offline-images-size{font-size:.9em;white-space:normal}

@@ -5,7 +5,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="SDA Hymnal"><meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icons/icon-180.png">
-<title>SDA Hymnal - 15.0 beta 14</title><link rel="stylesheet" href="styles.css">
+<title>SDA Hymnal - 15.0 beta 15</title><link rel="stylesheet" href="styles.css">
 <script defer src="vendor/opensheetmusicdisplay.min.js"></script><script defer src="vendor/jspdf.umd.min.js"></script><script defer src="vendor/svg2pdf.umd.min.js"></script><script defer src="app.js"></script>
 <script defer src="vendor/fflate.min.js"></script><script defer src="offline-config.js"></script><script defer src="offline.js"></script>
 </head>
@@ -23,8 +23,8 @@
 <p id="offline-status" role="status">Preparing offline support…</p>
 </div>
 
-<div id="version">Version 15.0 beta 14</div>
-<details id="offline-help"><summary>Offline use on iPhone</summary><p>In Safari, tap Share → Add to Home Screen. Open the Home Screen app while online, then tap Save Hymnal for Offline Use. Keep it open until Ready offline appears.</p><p>Saves all available MusicXML scores, English and Spanish lyrics, and the app. Sheet images are online-only. Test in Airplane Mode before you need it. The app checks for updates each time it opens. A notice at the bottom offers new or changed files only. Offline or failed checks leave the saved hymnal working. If iPhone storage is cleared, download again.</p></details>
+<div id="version">Version 15.0 beta 15</div>
+<details id="offline-help"><summary>Offline use on iPhone</summary><p>In Safari, tap Share → Add to Home Screen. Open the Home Screen app while online, then tap Save Hymnal for Offline Use. Keep it open until Ready offline appears.</p><p>Saves all available MusicXML scores, English and Spanish lyrics, and the app. Spanish fallback images can also be saved in Settings → Offline storage. Test in Airplane Mode before you need it. The app checks for updates each time it opens. A notice at the bottom offers new or changed files only. Offline or failed checks leave the saved hymnal working. If iPhone storage is cleared, download again.</p></details>
 <div id="update-notice" hidden role="status"><p id="update-text"></p><button id="install-update" type="button">Download update</button></div>
 <span id="coverage"></span>
 </div>
@@ -51,12 +51,13 @@
 <label for="list-behavior">Hymn list</label><select id="list-behavior"><option value="top">Start at the top</option><option value="remember">Remember my place</option><option value="sticky">Keep search visible</option></select>
 <label><input id="keep-awake" type="checkbox"> Keep screen awake while viewing a hymn</label><p id="wake-status">Off by default. Works while a hymn is open, when supported by your browser.</p></fieldset>
 <fieldset id="offline-settings"><legend>Offline storage</legend>
-<label for="offline-language">Download language</label><select id="offline-language"><option value="both">English &amp; Spanish</option><option value="english">English</option><option value="spanish">Spanish</option></select>
+<p>Collections to save</p><div id="offline-collections" role="group" aria-label="Collections to save offline"></div>
 <label for="offline-content">Download content</label><select id="offline-content"><option value="scores">Scores &amp; lyrics</option><option value="lyrics">Lyrics only</option></select>
-<p>Downloads include all collections in the selected languages. These choices apply when you save or update the offline hymnal. Images are online-only.</p>
+<label><input id="offline-spanish-images" type="checkbox"> Download Spanish score images when no music score is available</label><p id="offline-images-size"></p>
+<p>All collections start selected. Images are optional and are replaced by music scores in later updates.</p>
 <button id="save-offline-selection" type="button">Save offline selection</button>
 <p id="storage-usage" role="status">Checking saved storage…</p><button id="clean-storage" type="button">Clean up unused files</button><p id="storage-status" role="status"></p>
-<p>Unused files are removed after a successful download. Files needed by your saved hymnal are kept, including files reused from older versions.</p></fieldset>
+<p>Unused files are removed after a successful download. Files still needed by your saved hymnal are kept.</p></fieldset>
 <label for="appearance">Appearance</label><select id="appearance"><option value="light-scores">Follow system, keep scores light</option><option value="system">Follow system</option><option value="light">Always light</option><option value="dark">Always dark</option></select>
 <fieldset><legend>Lyrics text size</legend><label for="lyrics-size">Size: <output id="lyrics-size-value">18 pt</output></label><input id="lyrics-size" type="range" min="12" max="40" step="1" value="18"><div id="font-presets"><button type="button" data-size="12">XS</button><button type="button" data-size="14">S</button><button type="button" data-size="18">M (default)</button><button type="button" data-size="22">L</button><button type="button" data-size="26">XL</button><button type="button" data-size="34">Huge</button></div></fieldset>
 <fieldset id="view-preferences"><legend>Score viewing</legend></fieldset><fieldset id="share-preferences"><legend>Score PDF sharing</legend></fieldset>

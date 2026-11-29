@@ -24,15 +24,16 @@
  function validateRelease(release) {
   // Hymnal Release Builder: extensible metadata, bounded to this site's safe paths.
   if(release.schema!==1||!release.id||!release.version||!Array.isArray(release.files)||!release.files.length)throw Error('Invalid release manifest');
-  release={...release,files:[...release.files,...(release.additionalFiles||[]),...(release.extensionFiles||[]),...(release.encodedFiles||[])]};
+  release={...release,files:[...release.files,...(release.additionalFiles||[]),...(release.extensionFiles||[]),...(release.encodedFiles||[]),...(release.optionalFiles||[])]};
   const paths=new Set();
   for(const file of release.files){
    const url=new URL(absolute(file.path)),inside=url.origin===base.origin&&url.pathname.startsWith(base.pathname);
    const declared=[...config.shell,...config.catalogs].includes(file.path);
-   const score=inside&&url.pathname.startsWith(new URL('musicxml/',base).pathname)&&url.pathname.endsWith('.musicxml');
+   const score=inside&&url.pathname.startsWith(new URL('musicxml/',base).pathname)&&url.pathname.toLowerCase().endsWith('.musicxml');
+   const image=file.kind==='fallback_image'&&file.collection==='sda'&&file.language==='spanish'&&url.origin===base.origin&&url.pathname.startsWith(new URL('../src/Hymnal.XF/Resources/Assets/MusicSheets/',base).pathname)&&/\.(png|jpe?g|webp)$/i.test(url.pathname);
    const catalog=inside&&file.kind==='catalog'&&/^collections\/[A-Za-z0-9._/-]+\.json$/.test(file.path)&&!file.path.split('/').includes('..');
    const shell=inside&&file.kind==='shell'&&(/\.(?:js|css|json|woff2?|ttf|otf)$/.test(file.path)||/^icons\/[A-Za-z0-9._/-]+\.(?:png|svg|ico)$/.test(file.path));
-   if(url.origin!==base.origin||url.search||url.hash||(!declared&&!score&&!catalog&&!shell)||!/^[a-f0-9]{64}$/.test(file.sha256)||!Number.isSafeInteger(file.bytes)||file.bytes<0||paths.has(url.href))throw Error('Invalid release file: '+file.path);
+   if(url.origin!==base.origin||url.search||url.hash||(!declared&&!score&&!catalog&&!shell&&!image)||!/^[a-f0-9]{64}$/.test(file.sha256)||!Number.isSafeInteger(file.bytes)||file.bytes<0||paths.has(url.href))throw Error('Invalid release file: '+file.path);
    paths.add(url.href);
   }
   // Collection catalogs can be added or removed between releases.
@@ -61,22 +62,32 @@
   } finally { clearTimeout(timer); }
  }
  function selection() {
-  try{return {language:['english','spanish','both'].includes(localStorage.getItem('beta-offline-language'))?localStorage.getItem('beta-offline-language'):'both',scores:localStorage.getItem('beta-offline-content')!=='lyrics'};}catch{return {language:'both',scores:true};}
+  let chosen={},images=false,scores=true,language='both',explicit=false;
+  try{const raw=localStorage.getItem('beta-offline-collections');explicit=raw!==null;chosen=JSON.parse(raw||'{}');images=localStorage.getItem('beta-offline-spanish-images')==='true';scores=localStorage.getItem('beta-offline-content')!=='lyrics';const prior=localStorage.getItem('beta-offline-language');if(!explicit&&['english','spanish'].includes(prior))language=prior;}catch{}
+  const collections=Object.fromEntries((config.offlineCollections||[]).map(item=>[item.key,chosen?.[item.key]!==false&&(!item.language||language==='both'||item.language===language)]));
+  return {language,scores,collections,images};
+ }
+ function collectionSelected(choice,collection,language){
+  if(choice.language&&choice.language!=='both'&&language&&choice.language!==language)return false;
+  return !choice.collections||choice.collections[collection==='sda'?'sda:'+language:collection]!==false;
  }
  function selectedRelease(release,choice) {
   return {...release,selection:choice,files:release.files.filter(file=>{
-   if(file.kind==='score')return choice.scores&&(choice.language==='both'||file.language===choice.language);
-   if(file.kind==='catalog')return choice.language==='both'||file.language===choice.language;
-   if(file.path==='../songs.json')return choice.language!=='spanish';
-   if(file.path==='../songs_es.json')return choice.language!=='english';
-   if(file.path==='collections/gyc-theme-songs.english.json')return choice.language!=='spanish';
-   if(file.path.endsWith('.musicxml'))return choice.scores&&(choice.language==='both'||(file.path.startsWith('../beta/musicxml/')?file.path.startsWith(`../beta/musicxml/${choice.language==='english'?'English':'Spanish'}/`):choice.language==='english'));
+   if(file.kind==='fallback_image')return !!choice.images&&choice.scores&&collectionSelected(choice,'sda','spanish');
+   if(file.kind==='score')return choice.scores&&collectionSelected(choice,file.collection||'sda',file.language);
+   if(file.kind==='catalog')return collectionSelected(choice,file.collection||'sda',file.language);
+   if(file.path==='../songs.json')return collectionSelected(choice,'sda','english');
+   if(file.path==='../songs_es.json')return collectionSelected(choice,'sda','spanish');
+   if(file.path.toLowerCase().endsWith('.musicxml'))return choice.scores&&collectionSelected(choice,'sda',file.path.startsWith('musicxml/Spanish/')?'spanish':'english');
    return true;
   })};
  }
- const defaultSelection={language:'both',scores:true};
- const sameSelection=(a,b)=>a.language===b.language&&a.scores===b.scores;
- const selectionLabel=choice=>(choice.language==='both'?'English & Spanish':choice.language==='english'?'English':'Spanish')+' · '+(choice.scores?'scores & lyrics':'lyrics only');
+ const defaultSelection={language:'both',scores:true,images:false};
+ const sameSelection=(a,b)=>a.scores===b.scores&&!!a.images===!!b.images&&(config.offlineCollections?.length?config.offlineCollections.every(c=>collectionSelected(a,c.collection,c.language)===collectionSelected(b,c.collection,c.language)):a.language===b.language);
+ const selectionLabel=choice=>{
+  const names=(config.offlineCollections||[]).filter(c=>collectionSelected(choice,c.collection,c.language)).map(c=>c.name);
+  return (names.length?names.join(', '):choice.collections?'No collections':choice.language==='english'?'English':choice.language==='spanish'?'Spanish':'English & Spanish')+' · '+(choice.scores?'scores & lyrics':'lyrics only')+(choice.images&&choice.scores&&collectionSelected(choice,'sda','spanish')?' · Spanish fallback images':'');
+ };
  const writeLock=fn=>navigator.locks?.request?navigator.locks.request('sda-hymnal-beta-storage',fn):fn();
  const ownExtraCache=name=>name===config.cache||name.startsWith('sda-hymnal-beta-offline-');
  async function storageSnapshot() {
@@ -133,6 +144,17 @@
   if(![...field.options].some(option=>option.value===field.value))field.value=fallback;
   field.addEventListener('change',()=>{try{localStorage.setItem(key,field.value);}catch{}if(ui('storage-status'))ui('storage-status').textContent='Selection saved. Tap Save offline selection to apply it.';});
  }
+ function setupOfflineChoices(){
+  const holder=ui('offline-collections');if(!holder)return;
+  holder.replaceChildren();const choice=selection();
+  for(const item of config.offlineCollections||[]){const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.checked=choice.collections[item.key]!==false;input.dataset.offlineCollection=item.key;input.addEventListener('change',()=>{const next=selection();next.collections[item.key]=input.checked;try{localStorage.setItem('beta-offline-collections',JSON.stringify(next.collections));}catch{}choiceChanged();});label.append(input,document.createTextNode(' '+item.name));holder.append(label);}
+  const image=ui('offline-spanish-images');if(image){image.checked=choice.images;image.addEventListener('change',()=>{try{localStorage.setItem('beta-offline-spanish-images',String(image.checked));}catch{}choiceChanged();});}
+  const info=config.offlineImages||{};if(ui('offline-images-size'))ui('offline-images-size').textContent=info.files?`${info.hymns} hymns · about ${info.bytes>=1073741824?(info.bytes/1073741824).toFixed(2)+' GB':(info.bytes/1048576).toFixed(1)+' MB'}. Images are removed after an update supplies their music scores.`:'No Spanish fallback images are currently available.';
+  ui('offline-content')?.addEventListener('change',choiceChanged);choiceChanged(false);
+ }
+ function choiceChanged(announce=true){const choice=selection();if(ui('offline-spanish-images'))ui('offline-spanish-images').disabled=busy||!choice.scores||!collectionSelected(choice,'sda','spanish');if(announce&&ui('storage-status'))ui('storage-status').textContent='Selection saved. Tap Save offline selection to apply it.';}
+ function setChoiceBusy(value){for(const field of ui('offline-collections')?.querySelectorAll('input')||[])field.disabled=value;if(ui('offline-spanish-images'))ui('offline-spanish-images').disabled=value;if(!value)choiceChanged(false);}
+ setupOfflineChoices();
  ui('clean-storage')?.addEventListener('click',cleanStorage);
  ui('save-offline-selection')?.addEventListener('click',()=>void downloadRelease());
  async function fetchRelease() { return validateRelease(JSON.parse(new TextDecoder().decode(await fresh('release.json')))); }
@@ -148,11 +170,11 @@
   installed = await readInstalled();
   button.hidden=!!installed;checkButton.hidden=!installed;
   button.textContent='Save Hymnal for Offline Use';
-  if (!installed) { message('Choose languages and content in Settings, then save the hymnal for offline use. Images stay online-only.'); return; }
+  if (!installed) { message('Choose languages and content in Settings, then save the hymnal for offline use. Optional Spanish images can be selected in Settings.'); return; }
   const missing = await missingFiles(installed);
   if (missing.length) { message('Some offline files are missing. Use Download update to repair them.'); notice.hidden=false;updateText.textContent='Your offline download needs repair. Tap Download update to save the missing files.'; return; }
   const scores = installed.files.filter(file => file.path.endsWith('.musicxml')).length;
-  message(`Ready offline · ${installed.version} · ${selectionLabel(installed.selection||defaultSelection)}${scores?' · '+scores+' scores':''}. Images are online-only.`);
+  message(`Ready offline · ${installed.version} · ${selectionLabel(installed.selection||defaultSelection)}${scores?' · '+scores+' scores':''}. `);
   checkButton.textContent = 'Check for updates';
  }
  function showUpdate(release, repair = false) {
@@ -210,6 +232,7 @@
   if (busy) return;
   if (!registration?.active) { await setup(); if (!registration?.active) return; }
   busy = true; button.disabled = true; updateButton.disabled = true;
+  setChoiceBusy(true);
   progress.hidden = false; progress.max = 100; progress.value = 0;
   for(const id of ['offline-language','offline-content','clean-storage','save-offline-selection'])if(ui(id))ui(id).disabled=true;
   let wakeLock;
@@ -221,13 +244,15 @@
    const cache = await caches.open(config.contentCache);
    message('Checking saved files…'); await migrateFiles(release,cache);
    let missing = await missingFiles(release);
-   const collection=(published.collections||[]).find(item=>sameSelection(item.selection,choice));
-   const packs=collection||(sameSelection(choice,defaultSelection)?published:{});
+   const coreChoice={...choice,images:false};
+   const collection=(published.collections||[]).find(item=>sameSelection(item.selection,coreChoice));
+   const packs=collection||(sameSelection(coreChoice,defaultSelection)?published:{});
    const selectionChanged=installed&&!sameSelection(installed.selection||defaultSelection,choice);
    const delta = !selectionChanged&&(packs.deltas||[]).find(pack=>pack.from===installed?.id);
    const pack=validArchive(delta)?delta:(!installed||selectionChanged||missing.length>release.files.length/2)&&validArchive(packs.full)?packs.full:null;
    // For small repairs/resumes, individual verified files avoid downloading an already-installed ZIP again.
-   if (missing.length && pack && (pack.bytes < missing.reduce((total,file) => total+file.bytes,0))) {
+   const coreMissing=missing.filter(file=>file.kind!=='fallback_image');
+   if (coreMissing.length && pack && (pack.bytes < coreMissing.reduce((total,file) => total+file.bytes,0))) {
     const mb = (pack.bytes/1048576).toFixed(1);
     message(`Downloading ${pack === delta ? 'update' : 'offline collection'} (${mb} MB)… Keep this app open.`);
     try {
@@ -248,11 +273,14 @@
     } catch (error) { console.warn('ZIP unavailable; retrying only the required individual files.',error); }
    }
    missing = await missingFiles(release);
-   for (let i=0;i<missing.length;i++) {
-    message(`Saving changed files… ${i+1} of ${missing.length}. Keep this app open.`);
-    await saveFile(cache,missing[i],await fresh(absolute(missing[i].path),45000));
-    progress.value = 90+Math.round(9*(i+1)/missing.length);
-   }
+   let cursor=0,completed=0,downloadError=null;
+   await Promise.all(Array.from({length:Math.min(3,missing.length)},async()=>{
+    while(!downloadError&&cursor<missing.length){const file=missing[cursor++];try{
+     message(`Saving files… ${completed+1} of ${missing.length}. Keep this app open.`);
+     await saveFile(cache,file,await fresh(absolute(file.path),90000));completed++;progress.value=90+Math.round(9*completed/missing.length);
+    }catch(error){downloadError=error;}}
+   }));
+   if(downloadError)throw downloadError;
    if ((await missingFiles(release)).length) throw new Error('Incomplete download');
    // One atomic pointer switch: old files stay available while the replacement is prepared.
    await (await caches.open(config.stateCache)).put(stateURL,new Response(JSON.stringify({...release,savedAt:new Date().toISOString()}),{headers:{'Content-Type':'application/json'}}));
@@ -267,7 +295,7 @@
    message(installed ? 'Update interrupted. Your previous offline hymnal is still available. Tap Download update when connected.' : 'Download interrupted. Saved files are kept; tap Retry download when connected.');
    if(installed){notice.hidden=false;updateText.textContent='Update interrupted. Tap Download update to retry; your saved hymnal is still available.';}else button.textContent = 'Retry offline download';
   } finally {
-   busy = false; button.disabled = false; updateButton.disabled = false;
+   busy = false; setChoiceBusy(false); button.disabled = false; updateButton.disabled = false;
    for(const id of ['offline-language','offline-content','clean-storage','save-offline-selection'])if(ui(id))ui(id).disabled=false;
    if (wakeLock) try { await wakeLock.release(); } catch {}
    void refreshStorage();

@@ -1,7 +1,7 @@
 self.HYMNAL_OFFLINE = {
  offlineCollections: [{"key": "sda:english", "collection": "sda", "language": "english", "name": "English SDA Hymnal"}, {"key": "sda:spanish", "collection": "sda", "language": "spanish", "name": "Spanish SDA Hymnal"}, {"key": "gyc-theme-songs", "collection": "gyc-theme-songs", "name": "GYC Theme Songs"}, {"key": "happy-songs-for-boys-and-girls", "collection": "happy-songs-for-boys-and-girls", "name": "Happy Songs for Boys and Girls"}],
- offlineImages: {"files": 476, "bytes": 1181216229, "hymns": 422},
- version: "15.0 beta 16",
+ offlineImages: {"files": 406, "bytes": 1009048512, "hymns": 358},
+ version: "15.0 beta 17",
  cache: 'sda-hymnal-beta-bootstrap-v2',
  contentCache: 'sda-hymnal-beta-files-v1',
  stateCache: 'sda-hymnal-beta-state-v1',

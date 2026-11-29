@@ -2,8 +2,8 @@
   "schema": 1,
   "platform": "kindle-touch-k5",
   "app": {
-    "id": "kindle-15.0-beta-16-41a8225d7c5e2d44",
-    "version": "15.0 beta 16",
+    "id": "kindle-15.0-beta-17-1b138427d43a6877",
+    "version": "15.0 beta 17",
     "files": [
       {
         "path": "HymnPiano.wav",
@@ -13,9 +13,9 @@
       },
       {
         "path": "README.txt",
-        "sha256": "25ac61dec5c418abebbf2b35e98dc8c22128e02b4854da76d2757ba3cca0130a",
+        "sha256": "94f4e025f9438459e71a29ac5f3dbdb6df866f2db35ef1b93d87103bc52194df",
         "bytes": 7190,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/25ac61dec5c418abebbf2b35e98dc8c22128e02b4854da76d2757ba3cca0130a"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/94f4e025f9438459e71a29ac5f3dbdb6df866f2db35ef1b93d87103bc52194df"
       },
       {
         "path": "audio_timeline.py",
@@ -31,9 +31,9 @@
       },
       {
         "path": "backend.py",
-        "sha256": "b361bdc5eeb24534bfdfa21cf2b58e080e400dd85fe7ae504934c10d1ea73e5e",
+        "sha256": "923927789b47147cf16f576d43e96fb21295514c3bbd63135c2715bed449b277",
         "bytes": 57523,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/b361bdc5eeb24534bfdfa21cf2b58e080e400dd85fe7ae504934c10d1ea73e5e"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/923927789b47147cf16f576d43e96fb21295514c3bbd63135c2715bed449b277"
       },
       {
         "path": "bin/hymnal",
@@ -61,7 +61,7 @@
       },
       {
         "path": "catalogs/collections.json",
-        "sha256": "fd81a93ddf0252b2b9425da205e809bf11f6dc588e1e1191bfe305c44d3afef3",
+        "sha256": "91b4d3812e8eb91e631d07e75fb8340d66ddbd5e1b7ca2a3f01d373bfd4bf8a4",
         "bytes": 204492,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections.json",
         "kind": "shared_catalog",
@@ -171,9 +171,9 @@
       },
       {
         "path": "source/hymnal.c",
-        "sha256": "7a74e4cf9bd1f043d3ca0a13ffe31af425e00b10e13c7dc68d9d21813fa712d9",
+        "sha256": "2ce9e670173a9dcb273ddfba8d17b71a4eab9adc7e8e60fd3685d22c63ee7bae",
         "bytes": 91142,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/7a74e4cf9bd1f043d3ca0a13ffe31af425e00b10e13c7dc68d9d21813fa712d9"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/2ce9e670173a9dcb273ddfba8d17b71a4eab9adc7e8e60fd3685d22c63ee7bae"
       },
       {
         "path": "source/image_geometry.h",
@@ -470,8 +470,8 @@
     ]
   },
   "data": {
-    "id": "15.0-beta-16-d838c1b51cda135a",
-    "version": "15.0 beta 16",
+    "id": "15.0-beta-17-e2bf2ed8fc7b7d2c",
+    "version": "15.0 beta 17",
     "files": [
       {
         "kind": "catalog",
@@ -489,8 +489,8 @@
         "collection": "sda",
         "website_path": "../songs_es.json",
         "path": "catalogs/songs_es.json",
-        "sha256": "ea11a1be60fdbe2d0fe15bb413d866f0960dde1be5eacbf7125ea73766e7f037",
-        "bytes": 462640,
+        "sha256": "5cdb5f67f3f4819e054f24d20bedb13439a4690bdf4f3535afbce478f91bb2a4",
+        "bytes": 477091,
         "url": "https://ormt03.github.io/SDA-HYMNAL/songs_es.json"
       },
       {
@@ -503,14 +503,14 @@
       {
         "website_path": "scores.json",
         "path": "catalogs/scores.json",
-        "sha256": "fdd4eb7292c3ddccbd63d22117e017449113b5071c92ffb6db1dcb4fca4443f3",
-        "bytes": 71867,
+        "sha256": "a6a1488cc3bed763f64f8a6635e1df8e7d1569667928bff6c655cc93ac19b977",
+        "bytes": 76788,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/scores.json"
       },
       {
         "website_path": "collections.json",
         "path": "musicxml/English/_collections/collections.json",
-        "sha256": "fd81a93ddf0252b2b9425da205e809bf11f6dc588e1e1191bfe305c44d3afef3",
+        "sha256": "91b4d3812e8eb91e631d07e75fb8340d66ddbd5e1b7ca2a3f01d373bfd4bf8a4",
         "bytes": 204492,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections.json"
       },
@@ -9406,6 +9406,646 @@
       },
       {
         "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/192_Llena_mi_ser.musicxml",
+        "path": "musicxml/Spanish/192_Llena_mi_ser.musicxml",
+        "sha256": "0d1ef7b83ca41f63148fbe810a33c513ff302d782de2ffa9dee9632257d17af8",
+        "bytes": 77256,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/192_Llena_mi_ser.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/193_Dios_nos_ha_dado_promesa.musicxml",
+        "path": "musicxml/Spanish/193_Dios_nos_ha_dado_promesa.musicxml",
+        "sha256": "71a5e591050d3c7f956449cfd2fb54eb03440664942e0af69ae5d0e3c2b08b84",
+        "bytes": 111423,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/193_Dios_nos_ha_dado_promesa.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/194_Vive_en_mí.musicxml",
+        "path": "musicxml/Spanish/194_Vive_en_mí.musicxml",
+        "sha256": "9c340bbe4895900fd1ac75b61fa1cbc0b5278ea755fec0da5d63daefe1ddd0ca",
+        "bytes": 103853,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/194_Vive_en_m%C3%AD.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/195_Abre_mis_ojos_a_la_luz.musicxml",
+        "path": "musicxml/Spanish/195_Abre_mis_ojos_a_la_luz.musicxml",
+        "sha256": "84023921f34e399ecb8156535f71b077efb3dffd8a024a3e5f12466fce15998d",
+        "bytes": 122132,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/195_Abre_mis_ojos_a_la_luz.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/196_Santo_Espíritu_de_Dios.musicxml",
+        "path": "musicxml/Spanish/196_Santo_Espíritu_de_Dios.musicxml",
+        "sha256": "135e0bd7fd7212d9e1e7d0ea484f149a5e0183113a339c3ced0df77004ae5883",
+        "bytes": 66720,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/196_Santo_Esp%C3%ADritu_de_Dios.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/197_Dulce_Espíritu.musicxml",
+        "path": "musicxml/Spanish/197_Dulce_Espíritu.musicxml",
+        "sha256": "c40307b5fec19fd5f63aee2706baf5b8162dedad5110f63eb34fdc6c1b1da398",
+        "bytes": 142599,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/197_Dulce_Esp%C3%ADritu.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/198_Desciende_Espíritu_de_amor.musicxml",
+        "path": "musicxml/Spanish/198_Desciende_Espíritu_de_amor.musicxml",
+        "sha256": "be64132c9f551bc30aab0b3ea29765981a86c0467adccf31890a80c92fe39ef5",
+        "bytes": 56588,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/198_Desciende_Esp%C3%ADritu_de_amor.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/199_Movidos_por_tu_Espíritu.musicxml",
+        "path": "musicxml/Spanish/199_Movidos_por_tu_Espíritu.musicxml",
+        "sha256": "d2fe243dceb1b0bbb93db8a0cf3d2585bb072bc8f5dbf543d849ea975c95e635",
+        "bytes": 74091,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/199_Movidos_por_tu_Esp%C3%ADritu.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/200_Bautízanos_hoy.musicxml",
+        "path": "musicxml/Spanish/200_Bautízanos_hoy.musicxml",
+        "sha256": "1cd699571cad57f3c8967b8df4702cb6dce19aee6c295ba93a57c6f653aeeda0",
+        "bytes": 67756,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/200_Baut%C3%ADzanos_hoy.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/201_Canción_del_Espíritu.musicxml",
+        "path": "musicxml/Spanish/201_Canción_del_Espíritu.musicxml",
+        "sha256": "ae6e09254cdb548ea0d95047b2fb5a3c7275c9ab11befe3b11afcc4fbea1e69e",
+        "bytes": 125379,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/201_Canci%C3%B3n_del_Esp%C3%ADritu.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/202_Danos_el_fuego.musicxml",
+        "path": "musicxml/Spanish/202_Danos_el_fuego.musicxml",
+        "sha256": "b3831fd7dca0a53670ec6020681b87187fd19c1e756a2359410c0bc25ac375ec",
+        "bytes": 69894,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/202_Danos_el_fuego.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/203_Santo_Espíritu_llena_mi_vida.musicxml",
+        "path": "musicxml/Spanish/203_Santo_Espíritu_llena_mi_vida.musicxml",
+        "sha256": "921d8d937d0a6eec9dfc2e3dda5f8b31ba951ee0fb773fb6c9445ac2e8c92141",
+        "bytes": 90346,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/203_Santo_Esp%C3%ADritu_llena_mi_vida.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/204_Oh_cantádmelas_otra_vez.musicxml",
+        "path": "musicxml/Spanish/204_Oh_cantádmelas_otra_vez.musicxml",
+        "sha256": "75da7650d750b4c1a9d17d7f3d213b894d51653b491a2e3ba6a5314344f5a56a",
+        "bytes": 119084,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/204_Oh_cant%C3%A1dmelas_otra_vez.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/205_Dadme_la_Biblia.musicxml",
+        "path": "musicxml/Spanish/205_Dadme_la_Biblia.musicxml",
+        "sha256": "ea8b4833b34f3c93fd822bc81a684aade1c31a23f096fbb88f30fa6b6607e9dd",
+        "bytes": 129171,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/205_Dadme_la_Biblia.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/206_Padre_tu_Palabra_es_mi_delicia.musicxml",
+        "path": "musicxml/Spanish/206_Padre_tu_Palabra_es_mi_delicia.musicxml",
+        "sha256": "8b7eeb9765b7535aacbd0b6c2f0599beae0a47da6d9e005201c565e63dc2ba84",
+        "bytes": 100837,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/206_Padre_tu_Palabra_es_mi_delicia.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/207_Dios_nos_habla.musicxml",
+        "path": "musicxml/Spanish/207_Dios_nos_habla.musicxml",
+        "sha256": "96f98ea93eb0df04d7196d2737b5adfd7cc0a16f5393aa46bb2e43f63d5075e6",
+        "bytes": 146173,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/207_Dios_nos_habla.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/208_¡Santa_Biblia!.musicxml",
+        "path": "musicxml/Spanish/208_¡Santa_Biblia!.musicxml",
+        "sha256": "ab9a7a2c1d0c1ff77bfd5015303fbeec012e5cc685308d305d0f4a80d6254c74",
+        "bytes": 79087,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/208_%C2%A1Santa_Biblia%21.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/209_La_Biblia_nos_habla_de_Cristo.musicxml",
+        "path": "musicxml/Spanish/209_La_Biblia_nos_habla_de_Cristo.musicxml",
+        "sha256": "d91ea59555d7e7d50237fcdaefb59eb1ce08d95bcecab4e6620457cf52fb6d77",
+        "bytes": 191503,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/209_La_Biblia_nos_habla_de_Cristo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/210_Huye_cual_ave.musicxml",
+        "path": "musicxml/Spanish/210_Huye_cual_ave.musicxml",
+        "sha256": "2587eab92ff634086eabb3241e8a0879e37339d8325362c0a380348df4d0641e",
+        "bytes": 112445,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/210_Huye_cual_ave.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/211_Fija_tus_ojos_en_Cristo.musicxml",
+        "path": "musicxml/Spanish/211_Fija_tus_ojos_en_Cristo.musicxml",
+        "sha256": "f1917e4f4045fe900aa451fc27878995af21b0e8225b9162d7d14631b6c22f97",
+        "bytes": 126357,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/211_Fija_tus_ojos_en_Cristo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/212_A_tu_puerta_Cristo_está.musicxml",
+        "path": "musicxml/Spanish/212_A_tu_puerta_Cristo_está.musicxml",
+        "sha256": "2d2c34d5cb127b86838edc09c378d346053831fab6d21b89ddad8f0ce396c74e",
+        "bytes": 108577,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/212_A_tu_puerta_Cristo_est%C3%A1.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/213_Tierno_y_amante_Jesús_nos_invita.musicxml",
+        "path": "musicxml/Spanish/213_Tierno_y_amante_Jesús_nos_invita.musicxml",
+        "sha256": "7c40f05f6ce4745ce2c3d1ada353509e0e057e50aa23d7c04aa171fd5c154816",
+        "bytes": 119658,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/213_Tierno_y_amante_Jes%C3%BAs_nos_invita.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/214_Mientras_Jesús_te_llama.musicxml",
+        "path": "musicxml/Spanish/214_Mientras_Jesús_te_llama.musicxml",
+        "sha256": "53189345f05a06e7499da10304cc8eef550c89fa110ed8e0446dcfb2686caa3a",
+        "bytes": 94346,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/214_Mientras_Jes%C3%BAs_te_llama.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/215_Con_voz_benigna_te_llama_Jesús.musicxml",
+        "path": "musicxml/Spanish/215_Con_voz_benigna_te_llama_Jesús.musicxml",
+        "sha256": "147f93bd9daa725fcb854a0a4c7f6d99b46f94d93ab53aee22c13caa27d49414",
+        "bytes": 116959,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/215_Con_voz_benigna_te_llama_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/216_Dios_al_pródigo_llama.musicxml",
+        "path": "musicxml/Spanish/216_Dios_al_pródigo_llama.musicxml",
+        "sha256": "42442686befc205e63bb8478a9efeca04adc2fcf336870839f7e63b59103055e",
+        "bytes": 159868,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/216_Dios_al_pr%C3%B3digo_llama.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/217_Bienvenida_da_Jesús.musicxml",
+        "path": "musicxml/Spanish/217_Bienvenida_da_Jesús.musicxml",
+        "sha256": "b9343431d68cc501d4df20cdb767f4bdaacaa35147e2da9b70797c2d0b03ac95",
+        "bytes": 122231,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/217_Bienvenida_da_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/218_A_Jesucristo_ven_sin_tardar.musicxml",
+        "path": "musicxml/Spanish/218_A_Jesucristo_ven_sin_tardar.musicxml",
+        "sha256": "f3c2e080d46363cae5d759f8d7b2f0ca161e0f8d540d93c7e672087f436478c9",
+        "bytes": 105886,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/218_A_Jesucristo_ven_sin_tardar.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/219_Tan_triste_y_tan_lejos_de_Dios.musicxml",
+        "path": "musicxml/Spanish/219_Tan_triste_y_tan_lejos_de_Dios.musicxml",
+        "sha256": "4071b24beddba8d39da5100465afc187ecb36edff66b19404cabd26612b847fc",
+        "bytes": 131174,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/219_Tan_triste_y_tan_lejos_de_Dios.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/220_Allá_la_puerta_abierta_está.musicxml",
+        "path": "musicxml/Spanish/220_Allá_la_puerta_abierta_está.musicxml",
+        "sha256": "b300217f4c5e99e9d1d520493c60eb1da83b035b50df94a1a2aaa156124a39c7",
+        "bytes": 98515,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/220_All%C3%A1_la_puerta_abierta_est%C3%A1.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/221_Puertas_abiertas_encontrarán.musicxml",
+        "path": "musicxml/Spanish/221_Puertas_abiertas_encontrarán.musicxml",
+        "sha256": "799a7d71072d3c2f211c235430acd87f858baf058a6590c43e3a87637547ee60",
+        "bytes": 125311,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/221_Puertas_abiertas_encontrar%C3%A1n.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/222_Del_trono_celestial.musicxml",
+        "path": "musicxml/Spanish/222_Del_trono_celestial.musicxml",
+        "sha256": "835b69b874589b0d602930d7832babc3338e96969c6bffe853114436bae0c11b",
+        "bytes": 116001,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/222_Del_trono_celestial.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/223_Oí_la_voz_del_Salvador.musicxml",
+        "path": "musicxml/Spanish/223_Oí_la_voz_del_Salvador.musicxml",
+        "sha256": "226ddd5f6d35c2a3fad77dffc17ffe376785273aea27661dacfd1f5e3e8c570c",
+        "bytes": 104846,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/223_O%C3%AD_la_voz_del_Salvador.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/224_Oí_la_voz_del_buen_Jesús.musicxml",
+        "path": "musicxml/Spanish/224_Oí_la_voz_del_buen_Jesús.musicxml",
+        "sha256": "c570d5e47680396fc475867c1470f1909e51b0c57f132b522a8ae6cbfb5ad061",
+        "bytes": 138033,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/224_O%C3%AD_la_voz_del_buen_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/225_Un_hombre_llegose_de_noche_a_Jesús.musicxml",
+        "path": "musicxml/Spanish/225_Un_hombre_llegose_de_noche_a_Jesús.musicxml",
+        "sha256": "d60df104129a3fe92167698c765102b4788f7e796ffd47a96e6bb8ca3870f252",
+        "bytes": 128882,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/225_Un_hombre_llegose_de_noche_a_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/226_Buscad_primero.musicxml",
+        "path": "musicxml/Spanish/226_Buscad_primero.musicxml",
+        "sha256": "29fb21973aee7d0e626a2d82f8a1c4884d4d954499dc5f1459a24c5fc3116b11",
+        "bytes": 61342,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/226_Buscad_primero.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/227_Preste_oídos_el_humano.musicxml",
+        "path": "musicxml/Spanish/227_Preste_oídos_el_humano.musicxml",
+        "sha256": "53967e8769d8a759c3aec15db372b6a10347f9219c93541ed0eb238f76017b7d",
+        "bytes": 140559,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/227_Preste_o%C3%ADdos_el_humano.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/228_Me_buscaréis_y_me_hallaréis.musicxml",
+        "path": "musicxml/Spanish/228_Me_buscaréis_y_me_hallaréis.musicxml",
+        "sha256": "38d1681da9012cd306e8da62c665555917b3583881059ed8c36420c51c07fe31",
+        "bytes": 66108,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/228_Me_buscar%C3%A9is_y_me_hallar%C3%A9is.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/229_¿Has_pensado_lo_que_puede_costar?.musicxml",
+        "path": "musicxml/Spanish/229_¿Has_pensado_lo_que_puede_costar?.musicxml",
+        "sha256": "5cfbd567ae5bcf47ea52b5cd4e824645fb206e74835cebc1bbcef02427e2312b",
+        "bytes": 123452,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/229_%C2%BFHas_pensado_lo_que_puede_costar%3F.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/230_Abre_tu_corazón.musicxml",
+        "path": "musicxml/Spanish/230_Abre_tu_corazón.musicxml",
+        "sha256": "8d29a7c50556a6f7c11ba5c6da6022ad045aa247cd0335fcda1f8b698a829833",
+        "bytes": 62865,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/230_Abre_tu_coraz%C3%B3n.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/231_Todo_en_el_altar.musicxml",
+        "path": "musicxml/Spanish/231_Todo_en_el_altar.musicxml",
+        "sha256": "474bee42ade06daa4f0dd0f96c04d8ddbf24c28d929ff0bd8af1b7ac4f06431d",
+        "bytes": 147832,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/231_Todo_en_el_altar.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/232_Entrégate_en_oración.musicxml",
+        "path": "musicxml/Spanish/232_Entrégate_en_oración.musicxml",
+        "sha256": "fa6433d46eb0b738aae8ba7ccaf0758d39234010d947c6758a20b442f131b372",
+        "bytes": 44358,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/232_Entr%C3%A9gate_en_oraci%C3%B3n.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/233_Ven_a_la_Fuente_de_vida.musicxml",
+        "path": "musicxml/Spanish/233_Ven_a_la_Fuente_de_vida.musicxml",
+        "sha256": "228b152d0ec51d8b5a04662a4d613565ea0294dc832b2322557300039036b3a3",
+        "bytes": 103278,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/233_Ven_a_la_Fuente_de_vida.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/234_¿Temes_que_en_la_lucha?.musicxml",
+        "path": "musicxml/Spanish/234_¿Temes_que_en_la_lucha?.musicxml",
+        "sha256": "00524f62de1fbfd69230bdd816a8e1d91ca4dfd62b58aeee656a36a12206b248",
+        "bytes": 116128,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/234_%C2%BFTemes_que_en_la_lucha%3F.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/235_La_razón_de_vivir.musicxml",
+        "path": "musicxml/Spanish/235_La_razón_de_vivir.musicxml",
+        "sha256": "1da1233707a58ce66e7a57e615828500bd1f7dd4e9a65a17d90a020f7fbcae29",
+        "bytes": 186236,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/235_La_raz%C3%B3n_de_vivir.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/236_A_Jesús_entrega_todo.musicxml",
+        "path": "musicxml/Spanish/236_A_Jesús_entrega_todo.musicxml",
+        "sha256": "8e3845d75959f718a58528f4a300eae452c8ba6cc67b7629bc06037b7ab0768c",
+        "bytes": 175999,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/236_A_Jes%C3%BAs_entrega_todo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/237_Jesús_hoy_espera_entrar_en_tu_ser.musicxml",
+        "path": "musicxml/Spanish/237_Jesús_hoy_espera_entrar_en_tu_ser.musicxml",
+        "sha256": "cc1fb5548b365b101dd2fee3b12f6b8ea23c300e9be54051cf16213f0643072a",
+        "bytes": 130991,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/237_Jes%C3%BAs_hoy_espera_entrar_en_tu_ser.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/238_Yo_escucho_buen_Jesús.musicxml",
+        "path": "musicxml/Spanish/238_Yo_escucho_buen_Jesús.musicxml",
+        "sha256": "4da37de5917da97db0278495274df7b6390f71ae0442bd35a209d79404be9e26",
+        "bytes": 92093,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/238_Yo_escucho_buen_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/239_De_Dios_vagaba_lejos_yo.musicxml",
+        "path": "musicxml/Spanish/239_De_Dios_vagaba_lejos_yo.musicxml",
+        "sha256": "b15d52ea89c2694cd4a31ba52303955ef90bcbbd4d15674158014ac92f32cf1f",
+        "bytes": 89724,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/239_De_Dios_vagaba_lejos_yo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/240_Te_ruego_oh_Dios.musicxml",
+        "path": "musicxml/Spanish/240_Te_ruego_oh_Dios.musicxml",
+        "sha256": "2854849edc8b8ff1ddeeebd60ae1762817d8187463da3b5cc2fb1d1a406091fb",
+        "bytes": 118635,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/240_Te_ruego_oh_Dios.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/241_Perdón_te_ruego_mi_Señor_y_Dios.musicxml",
+        "path": "musicxml/Spanish/241_Perdón_te_ruego_mi_Señor_y_Dios.musicxml",
+        "sha256": "33053c2c442692369d2b4f931c30830b63760271d500c96686eaf5e866314c50",
+        "bytes": 153136,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/241_Perd%C3%B3n_te_ruego_mi_Se%C3%B1or_y_Dios.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/242_Una_es_Señor_mi_petición.musicxml",
+        "path": "musicxml/Spanish/242_Una_es_Señor_mi_petición.musicxml",
+        "sha256": "6db1f1299ee01ff0d3eb25938da3d93fb9ddb7108d08f43a193befb34279c9b7",
+        "bytes": 114692,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/242_Una_es_Se%C3%B1or_mi_petici%C3%B3n.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/243_Entrego_todo_a_Cristo.musicxml",
+        "path": "musicxml/Spanish/243_Entrego_todo_a_Cristo.musicxml",
+        "sha256": "a45d8d8d776856464ed58c589e80ca2613495dc0d41c821f159e05c96f1a43c5",
+        "bytes": 67573,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/243_Entrego_todo_a_Cristo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/244_Padre_Dios.musicxml",
+        "path": "musicxml/Spanish/244_Padre_Dios.musicxml",
+        "sha256": "7c8cd5653cf8910ddf68ec21d690552739db8b4b61b0b4eb5a990927a53d0025",
+        "bytes": 124935,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/244_Padre_Dios.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/245_Cúmplase_oh_Cristo_tu_voluntad.musicxml",
+        "path": "musicxml/Spanish/245_Cúmplase_oh_Cristo_tu_voluntad.musicxml",
+        "sha256": "8ede20e88ef0ef02f76cc52f3dceb07f660f2573baf9100e08c2acec57d21916",
+        "bytes": 82556,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/245_C%C3%BAmplase_oh_Cristo_tu_voluntad.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/246_Te_quiero_mi_Señor.musicxml",
+        "path": "musicxml/Spanish/246_Te_quiero_mi_Señor.musicxml",
+        "sha256": "eb6d5d6e98b086bdf0e60af24412f47599993e97efe61274cce74c608ae7be59",
+        "bytes": 85437,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/246_Te_quiero_mi_Se%C3%B1or.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/247_Yo_te_seguiré.musicxml",
+        "path": "musicxml/Spanish/247_Yo_te_seguiré.musicxml",
+        "sha256": "cc09423abe32191ddebc128df27a1dc5cbc22161d2f35bcb82b75116b0d9314c",
+        "bytes": 105418,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/247_Yo_te_seguir%C3%A9.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/248_Que_mi_vida_entera_esté.musicxml",
+        "path": "musicxml/Spanish/248_Que_mi_vida_entera_esté.musicxml",
+        "sha256": "1e03d3c00ea0451fb0e4a236f98666a05e28e8de29082e5b1e2d2ec4255d76fc",
+        "bytes": 112596,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/248_Que_mi_vida_entera_est%C3%A9.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/249_Tal_como_soy.musicxml",
+        "path": "musicxml/Spanish/249_Tal_como_soy.musicxml",
+        "sha256": "9ba85d0ef3ef2d4b50497402bda7b08ad6701dee0f5ba2e6f83014b6277bd1a7",
+        "bytes": 69735,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/249_Tal_como_soy.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/250_Padre_a_tus_pies_me_postro.musicxml",
+        "path": "musicxml/Spanish/250_Padre_a_tus_pies_me_postro.musicxml",
+        "sha256": "2192133b599b52b5f30c3951dc985a3d563afde2a4172f27ab4490c0589d9c45",
+        "bytes": 115326,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/250_Padre_a_tus_pies_me_postro.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/251_No_yo_sino_él.musicxml",
+        "path": "musicxml/Spanish/251_No_yo_sino_él.musicxml",
+        "sha256": "5a501eb1870a4b92b327e8846fb8a20a5307b28c4c39f42ebc86e069a143a813",
+        "bytes": 81908,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/251_No_yo_sino_%C3%A9l.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/252_Dejo_el_mundo.musicxml",
+        "path": "musicxml/Spanish/252_Dejo_el_mundo.musicxml",
+        "sha256": "02a9757be44e92f446108c608c4392a967c7ba93bb84a30ec9f738869572ac0b",
+        "bytes": 105300,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/252_Dejo_el_mundo.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/253_Tuyo_soy_Jesús.musicxml",
+        "path": "musicxml/Spanish/253_Tuyo_soy_Jesús.musicxml",
+        "sha256": "bf66cc282ca93c8a746960ad23c726a547b2c079ddbf8923eb16de514c64c843",
+        "bytes": 117340,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/253_Tuyo_soy_Jes%C3%BAs.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/254_Anhelo_ser_limpio.musicxml",
+        "path": "musicxml/Spanish/254_Anhelo_ser_limpio.musicxml",
+        "sha256": "8370eba493c5073a1e5f4ca8ea6ff8d6c74976a2d3a2350ad3620dd233e89408",
+        "bytes": 112052,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/254_Anhelo_ser_limpio.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "spanish",
+        "collection": "sda",
+        "website_path": "musicxml/Spanish/255_Oh_Cristo_te_adoro.musicxml",
+        "path": "musicxml/Spanish/255_Oh_Cristo_te_adoro.musicxml",
+        "sha256": "1a89cbfbfd07b0427dceb58d48224ee6593e5d322740992e37f6eeab6972cb67",
+        "bytes": 90458,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Spanish/255_Oh_Cristo_te_adoro.musicxml"
+      },
+      {
+        "kind": "score",
         "language": "english",
         "collection": "gyc-theme-songs",
         "website_path": "musicxml/GYC/Before_the_Throne.musicxml",
@@ -9636,9 +10276,9 @@
       }
     ],
     "archive": {
-      "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-full.zip",
-      "sha256": "e3d0b719336694983e00d67a4469c77efcfba281940eef747e89f99fce30ffdc",
-      "bytes": 5804272
+      "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-full.zip",
+      "sha256": "8e4e19f1730df564c688913eca43dabae07e8de4b3ab98f5e494c99f780db757",
+      "bytes": 6093365
     },
     "collections": [
       {
@@ -9647,9 +10287,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-both-lyrics-full.zip",
-          "sha256": "a3c17dac373ed520e29926dbda49670c2a0468943cef034cd2fc698c8ef3b77c",
-          "bytes": 1765273
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-both-lyrics-full.zip",
+          "sha256": "134eeafd9f9828a72f682da2109e30441cc9b7915e7a655b10abd83482f95b8e",
+          "bytes": 1768750
         }
       },
       {
@@ -9658,9 +10298,9 @@
           "scores": true
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-english-scores-full.zip",
-          "sha256": "228e68cded75ae5dce665cafb55bb268bec7b2fd9e3ce237395d45ccd8ec4f72",
-          "bytes": 4817004
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-english-scores-full.zip",
+          "sha256": "3f44db7fae4a7a92060bd19f300be280339be57aa5351f46bd42cb58586a63f9",
+          "bytes": 4818031
         }
       },
       {
@@ -9669,9 +10309,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-english-lyrics-full.zip",
-          "sha256": "5264d105022319a747f6700b07280dd09afe0c08666a4cda9a5ded182c4188df",
-          "bytes": 1633759
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-english-lyrics-full.zip",
+          "sha256": "562b6a934335356117a4e086b9f100475346e811a15f6cd6a1cc4e456990efd3",
+          "bytes": 1634786
         }
       },
       {
@@ -9680,9 +10320,9 @@
           "scores": true
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-spanish-scores-full.zip",
-          "sha256": "cba5cbf599a640e994bf7b6655018384c62d2a29b597b174780f413a928f32b2",
-          "bytes": 2432777
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-spanish-scores-full.zip",
+          "sha256": "5a987305436067f57d41beeaba2e0c0256fa5cb711c65b770099d1b2fc96a6ba",
+          "bytes": 2721870
         }
       },
       {
@@ -9691,9 +10331,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-16-d838c1b51cda135a-spanish-lyrics-full.zip",
-          "sha256": "144ead0087f15f10d77df09ee7a439f9b123cd2d7fb0f1d1026bf75c8d208223",
-          "bytes": 1577023
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-17-e2bf2ed8fc7b7d2c-spanish-lyrics-full.zip",
+          "sha256": "4070d2a1ae75784584517a61488de0a3aa70c4f5813aa3bcbd4ca7a44d61a8ef",
+          "bytes": 1580500
         }
       }
     ]

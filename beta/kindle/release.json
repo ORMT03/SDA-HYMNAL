@@ -2,8 +2,8 @@
   "schema": 1,
   "platform": "kindle-touch-k5",
   "app": {
-    "id": "kindle-15.0-beta-19-724025530b204873",
-    "version": "15.0 beta 19",
+    "id": "kindle-15.0-beta-20-5ed234d3e9eedf65",
+    "version": "15.0 beta 20",
     "files": [
       {
         "path": "HymnPiano.wav",
@@ -13,9 +13,9 @@
       },
       {
         "path": "README.txt",
-        "sha256": "e103967901fe149ff5613ab6ed4e0fd67fe989aa2382c697e99d8b4f3e7aee6c",
+        "sha256": "a50672db909de779e4931df29171d90517ddab95f8a73cbfb936383db2aa16a2",
         "bytes": 7190,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/e103967901fe149ff5613ab6ed4e0fd67fe989aa2382c697e99d8b4f3e7aee6c"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/a50672db909de779e4931df29171d90517ddab95f8a73cbfb936383db2aa16a2"
       },
       {
         "path": "audio_timeline.py",
@@ -31,9 +31,9 @@
       },
       {
         "path": "backend.py",
-        "sha256": "7953d479c4131734ad1d20444c1f0ebe1f1ba8b81e767c4a97f226420c3c6797",
+        "sha256": "51895552531b2babbe8468b27564ec9e4066501c885ba9c7dc63a2bbb477f6c7",
         "bytes": 57523,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/7953d479c4131734ad1d20444c1f0ebe1f1ba8b81e767c4a97f226420c3c6797"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/51895552531b2babbe8468b27564ec9e4066501c885ba9c7dc63a2bbb477f6c7"
       },
       {
         "path": "bin/hymnal",
@@ -61,8 +61,8 @@
       },
       {
         "path": "catalogs/collections.json",
-        "sha256": "9a4331de705076fc22693ec71aa629f2a15d9ee67971ad176d63cd0702bfd122",
-        "bytes": 208167,
+        "sha256": "73318f0745d16b60d9897c0fba2c7a706fb2cc52f89d689a2d4c96adbd8d2831",
+        "bytes": 216601,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections.json",
         "kind": "shared_catalog",
         "website_path": "collections.json",
@@ -72,8 +72,8 @@
       },
       {
         "path": "catalogs/collections/collections/happy-songs-for-boys-and-girls.english.json",
-        "sha256": "b3e0bd3c8f56da0b9724ed8928656d4a2c597251936602784f9ab2f0322451cf",
-        "bytes": 26251,
+        "sha256": "770b506b69141ebcc5818458e30f743d458b8a168562f040470aae1138976715",
+        "bytes": 56690,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections/happy-songs-for-boys-and-girls.english.json",
         "kind": "shared_catalog",
         "website_path": "collections/happy-songs-for-boys-and-girls.english.json",
@@ -171,9 +171,9 @@
       },
       {
         "path": "source/hymnal.c",
-        "sha256": "f7b73fd13b0361644371e4f8da4f59e2d69965f818ccb879cb8b2de0d8863fec",
+        "sha256": "7ed0889cfc2468744334d4b89def186aefa878a686c2ab87f4cb6654a9c29c50",
         "bytes": 91142,
-        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/f7b73fd13b0361644371e4f8da4f59e2d69965f818ccb879cb8b2de0d8863fec"
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/kindle/objects/7ed0889cfc2468744334d4b89def186aefa878a686c2ab87f4cb6654a9c29c50"
       },
       {
         "path": "source/image_geometry.h",
@@ -626,12 +626,312 @@
         "sha256": "84927d2844023b58151127dc8e6b172fa73c5c12385ce844d8c8c819ad587916",
         "bytes": 53530,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/031_Into_My_Heart.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/027_Faces_Bright.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/027_Faces_Bright.musicxml",
+        "sha256": "b286283731e99bbc830db5248fb865bb111b6f67df25ed4ef4b59b71708728bc",
+        "bytes": 158031,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/027_Faces_Bright.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/032_Sing_Along.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/032_Sing_Along.musicxml",
+        "sha256": "4bbc2a3dd59dac592c51162a1d174e6d0e0a24c5b2111349c68f002b7eb403d1",
+        "bytes": 78041,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/032_Sing_Along.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/033_Away_in_a_Manger.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/033_Away_in_a_Manger.musicxml",
+        "sha256": "44530d8d026ca02a89dc64b5fb7352ef034becc32ce692a0104dedaa12bcd3a0",
+        "bytes": 82948,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/033_Away_in_a_Manger.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/034_On_This_Happy_Day.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/034_On_This_Happy_Day.musicxml",
+        "sha256": "bc5adf2bd0b9e662f42b554f3ff0ab3ca130e7940911b0b961117fe6dff88b97",
+        "bytes": 77173,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/034_On_This_Happy_Day.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/035_Silent_Night_Holy_Night.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/035_Silent_Night_Holy_Night.musicxml",
+        "sha256": "6ff8c635abdadd4cbf8f69b6660c352e8235ddfdf214c48d244628d80dfa8754",
+        "bytes": 80601,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/035_Silent_Night_Holy_Night.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/036_O_Little_Town_of_Bethlehem.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/036_O_Little_Town_of_Bethlehem.musicxml",
+        "sha256": "1e051ad48e1a1ff48aedcd7ac56fd9d0918e3a6f74e4a0bcaf6cb87f4cd85da9",
+        "bytes": 114688,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/036_O_Little_Town_of_Bethlehem.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml",
+        "sha256": "dadb52137d228e0e804392361250c4f65b3da64bd04da0d1e733e731d17a2724",
+        "bytes": 64954,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/038_The_Golden_Morning.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/038_The_Golden_Morning.musicxml",
+        "sha256": "f0820f6e33a982daffc3095efef416b54b35a9562bdb2250bd895be0946c9d81",
+        "bytes": 104356,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/038_The_Golden_Morning.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/039_When_He_Cometh.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/039_When_He_Cometh.musicxml",
+        "sha256": "a52fe9dce51e73f6e557bf0afde0be9ac22049a9f65c9bf2288a03bf6b9cf46e",
+        "bytes": 87529,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/039_When_He_Cometh.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/040_Lift_Up_the_Trumpet.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/040_Lift_Up_the_Trumpet.musicxml",
+        "sha256": "e1cf9f71ac1fc5aa74d9bd383fa1428c1738e51e5a4f454577f34924df3c6962",
+        "bytes": 93714,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/040_Lift_Up_the_Trumpet.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/041_Crowns_for_the_Children.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/041_Crowns_for_the_Children.musicxml",
+        "sha256": "6c4714da77dd683f1fa82d1ea3084dc15f1aa68762f78f404e2306f4b51b0d24",
+        "bytes": 92791,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/041_Crowns_for_the_Children.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/042_Listen_to_the_Voice_of_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/042_Listen_to_the_Voice_of_Jesus.musicxml",
+        "sha256": "70b7b534b1836e2a8c0764a2c24bfbf00304846bae8a0d90f1dc07a584ef103c",
+        "bytes": 81797,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/042_Listen_to_the_Voice_of_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/043_I_Will_Follow_Thee.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/043_I_Will_Follow_Thee.musicxml",
+        "sha256": "d12a4e69842fec2959f87c9d5b0cce99c36f0b70b2728f3c0210716962682c21",
+        "bytes": 84811,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/043_I_Will_Follow_Thee.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/044_Were_the_Rainy_Day_Brigade.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/044_Were_the_Rainy_Day_Brigade.musicxml",
+        "sha256": "1ab57ec8016f1666ddae90af42300e10145a594c7aa3fb143ddfb9c987f99cfe",
+        "bytes": 176366,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/044_Were_the_Rainy_Day_Brigade.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/045_Smile_and_Be_Cheery.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/045_Smile_and_Be_Cheery.musicxml",
+        "sha256": "2d958cded09f363912c94920af2d0138f730fe26fe34b40def903684693ad786",
+        "bytes": 117401,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/045_Smile_and_Be_Cheery.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/046_Give_Your_Heart_to_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/046_Give_Your_Heart_to_Jesus.musicxml",
+        "sha256": "ea78f63922d533998e32671bec3ee35995cd225825c04d5f23fcb82dc18acf3e",
+        "bytes": 58317,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/046_Give_Your_Heart_to_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/047_A_Little_Talk_With_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/047_A_Little_Talk_With_Jesus.musicxml",
+        "sha256": "320652e1f9c4b858f60ab174b3faf9fbf029288ef3037bd728b382023dd75829",
+        "bytes": 159127,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/047_A_Little_Talk_With_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/048_Yield_Not_to_Temptation.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/048_Yield_Not_to_Temptation.musicxml",
+        "sha256": "0a41aa393b8d68ab33fe9780c979fee0f821ad5b3939f49846be11557f8517d8",
+        "bytes": 76513,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/048_Yield_Not_to_Temptation.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/049_Everybody_Ought_to_Love_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/049_Everybody_Ought_to_Love_Jesus.musicxml",
+        "sha256": "6887eea1f7ebbd6a803d6e0d4254d0c2c4ebec00d97679343947af4ec2fc4c11",
+        "bytes": 49783,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/049_Everybody_Ought_to_Love_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/050_Lovingly_Tenderly_Calling.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/050_Lovingly_Tenderly_Calling.musicxml",
+        "sha256": "54977837ec36ac9470379b463c3eae254a518cae7b528ef1db3400fb06ddb636",
+        "bytes": 100531,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/050_Lovingly_Tenderly_Calling.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/051_Two_Little_Eyes.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/051_Two_Little_Eyes.musicxml",
+        "sha256": "83ace4519fa5715370152636ff81d240b24d86b718a79730d06399e1b974bd04",
+        "bytes": 57470,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/051_Two_Little_Eyes.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/052_I_Dont_Have_to_Wait.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/052_I_Dont_Have_to_Wait.musicxml",
+        "sha256": "fe60c378a249fd9e50fce0e4f7e6498646eb9746ced6a7282e7297df0840d0ff",
+        "bytes": 97029,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/052_I_Dont_Have_to_Wait.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml",
+        "sha256": "8a9daa931eceb9806258dbe7e1222189515644ad4ebf07eca206f30513698a7d",
+        "bytes": 114209,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/054_By_the_Flags.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/054_By_the_Flags.musicxml",
+        "sha256": "8de190d53c9fe000217937daf42fd1c230df8fb10c76c06a6fd215cc5bbfd54f",
+        "bytes": 68905,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/054_By_the_Flags.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/055_Walking_in_the_Kings_Highway.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/055_Walking_in_the_Kings_Highway.musicxml",
+        "sha256": "42b88b2b6a03c26472440de8ed407f6ddb76dea811d2f2aa10ea478812ade3e1",
+        "bytes": 96715,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/055_Walking_in_the_Kings_Highway.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/056_All_for_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/056_All_for_Jesus.musicxml",
+        "sha256": "d28fbf1177fd5d9042394af939fa6f035669137fc3e31b037b2b8686f63d28dc",
+        "bytes": 77603,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/056_All_for_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml",
+        "sha256": "7017fa161fa33acd92de93bc110cb0ae860762d464d9d7139582315fa2dabd2c",
+        "bytes": 115924,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/058_Long_Ago_in_Old_Judea.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/058_Long_Ago_in_Old_Judea.musicxml",
+        "sha256": "49bf5396670b749db2f31cc49813050299447c1df99a61d5d31f43e013090f42",
+        "bytes": 95183,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/058_Long_Ago_in_Old_Judea.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/059_Smile.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/059_Smile.musicxml",
+        "sha256": "9de7b1c5ad481614ca68438c7287fdfe84fe5a4d7e22cf49a243479ec4ec8523",
+        "bytes": 82337,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/059_Smile.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/060_I_Have_the_Joy.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/060_I_Have_the_Joy.musicxml",
+        "sha256": "53999df82059b57cbf9b966fa322afdfeca12362cf04c842c37e85ef47d5848b",
+        "bytes": 72063,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/060_I_Have_the_Joy.musicxml"
       }
     ]
   },
   "data": {
-    "id": "15.0-beta-19-ff04525d3147b02e",
-    "version": "15.0 beta 19",
+    "id": "15.0-beta-20-507429ccb761f2af",
+    "version": "15.0 beta 20",
     "files": [
       {
         "kind": "catalog",
@@ -663,15 +963,15 @@
       {
         "website_path": "scores.json",
         "path": "catalogs/scores.json",
-        "sha256": "ff0f749764dfd020c51a105e3274a11bbe1db022ff30d15eaf58c3bf768c605f",
-        "bytes": 79016,
+        "sha256": "6b29d23273c7d410f885113a0683e49fc4c19de71ae63c9b5a70cbee3c3e6d8c",
+        "bytes": 83280,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/scores.json"
       },
       {
         "website_path": "collections.json",
         "path": "musicxml/English/_collections/collections.json",
-        "sha256": "9a4331de705076fc22693ec71aa629f2a15d9ee67971ad176d63cd0702bfd122",
-        "bytes": 208167,
+        "sha256": "73318f0745d16b60d9897c0fba2c7a706fb2cc52f89d689a2d4c96adbd8d2831",
+        "bytes": 216601,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections.json"
       },
       {
@@ -690,8 +990,8 @@
         "collection": "happy-songs-for-boys-and-girls",
         "website_path": "collections/happy-songs-for-boys-and-girls.english.json",
         "path": "musicxml/English/_collections/catalogs/collections/happy-songs-for-boys-and-girls.english.json",
-        "sha256": "b3e0bd3c8f56da0b9724ed8928656d4a2c597251936602784f9ab2f0322451cf",
-        "bytes": 26251,
+        "sha256": "770b506b69141ebcc5818458e30f743d458b8a168562f040470aae1138976715",
+        "bytes": 56690,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/collections/happy-songs-for-boys-and-girls.english.json"
       },
       {
@@ -10593,12 +10893,312 @@
         "sha256": "84927d2844023b58151127dc8e6b172fa73c5c12385ce844d8c8c819ad587916",
         "bytes": 53530,
         "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/031_Into_My_Heart.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/027_Faces_Bright.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/027_Faces_Bright.musicxml",
+        "sha256": "b286283731e99bbc830db5248fb865bb111b6f67df25ed4ef4b59b71708728bc",
+        "bytes": 158031,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/027_Faces_Bright.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/032_Sing_Along.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/032_Sing_Along.musicxml",
+        "sha256": "4bbc2a3dd59dac592c51162a1d174e6d0e0a24c5b2111349c68f002b7eb403d1",
+        "bytes": 78041,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/032_Sing_Along.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/033_Away_in_a_Manger.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/033_Away_in_a_Manger.musicxml",
+        "sha256": "44530d8d026ca02a89dc64b5fb7352ef034becc32ce692a0104dedaa12bcd3a0",
+        "bytes": 82948,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/033_Away_in_a_Manger.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/034_On_This_Happy_Day.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/034_On_This_Happy_Day.musicxml",
+        "sha256": "bc5adf2bd0b9e662f42b554f3ff0ab3ca130e7940911b0b961117fe6dff88b97",
+        "bytes": 77173,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/034_On_This_Happy_Day.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/035_Silent_Night_Holy_Night.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/035_Silent_Night_Holy_Night.musicxml",
+        "sha256": "6ff8c635abdadd4cbf8f69b6660c352e8235ddfdf214c48d244628d80dfa8754",
+        "bytes": 80601,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/035_Silent_Night_Holy_Night.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/036_O_Little_Town_of_Bethlehem.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/036_O_Little_Town_of_Bethlehem.musicxml",
+        "sha256": "1e051ad48e1a1ff48aedcd7ac56fd9d0918e3a6f74e4a0bcaf6cb87f4cd85da9",
+        "bytes": 114688,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/036_O_Little_Town_of_Bethlehem.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml",
+        "sha256": "dadb52137d228e0e804392361250c4f65b3da64bd04da0d1e733e731d17a2724",
+        "bytes": 64954,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/038_The_Golden_Morning.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/038_The_Golden_Morning.musicxml",
+        "sha256": "f0820f6e33a982daffc3095efef416b54b35a9562bdb2250bd895be0946c9d81",
+        "bytes": 104356,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/038_The_Golden_Morning.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/039_When_He_Cometh.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/039_When_He_Cometh.musicxml",
+        "sha256": "a52fe9dce51e73f6e557bf0afde0be9ac22049a9f65c9bf2288a03bf6b9cf46e",
+        "bytes": 87529,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/039_When_He_Cometh.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/040_Lift_Up_the_Trumpet.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/040_Lift_Up_the_Trumpet.musicxml",
+        "sha256": "e1cf9f71ac1fc5aa74d9bd383fa1428c1738e51e5a4f454577f34924df3c6962",
+        "bytes": 93714,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/040_Lift_Up_the_Trumpet.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/041_Crowns_for_the_Children.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/041_Crowns_for_the_Children.musicxml",
+        "sha256": "6c4714da77dd683f1fa82d1ea3084dc15f1aa68762f78f404e2306f4b51b0d24",
+        "bytes": 92791,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/041_Crowns_for_the_Children.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/042_Listen_to_the_Voice_of_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/042_Listen_to_the_Voice_of_Jesus.musicxml",
+        "sha256": "70b7b534b1836e2a8c0764a2c24bfbf00304846bae8a0d90f1dc07a584ef103c",
+        "bytes": 81797,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/042_Listen_to_the_Voice_of_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/043_I_Will_Follow_Thee.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/043_I_Will_Follow_Thee.musicxml",
+        "sha256": "d12a4e69842fec2959f87c9d5b0cce99c36f0b70b2728f3c0210716962682c21",
+        "bytes": 84811,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/043_I_Will_Follow_Thee.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/044_Were_the_Rainy_Day_Brigade.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/044_Were_the_Rainy_Day_Brigade.musicxml",
+        "sha256": "1ab57ec8016f1666ddae90af42300e10145a594c7aa3fb143ddfb9c987f99cfe",
+        "bytes": 176366,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/044_Were_the_Rainy_Day_Brigade.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/045_Smile_and_Be_Cheery.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/045_Smile_and_Be_Cheery.musicxml",
+        "sha256": "2d958cded09f363912c94920af2d0138f730fe26fe34b40def903684693ad786",
+        "bytes": 117401,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/045_Smile_and_Be_Cheery.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/046_Give_Your_Heart_to_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/046_Give_Your_Heart_to_Jesus.musicxml",
+        "sha256": "ea78f63922d533998e32671bec3ee35995cd225825c04d5f23fcb82dc18acf3e",
+        "bytes": 58317,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/046_Give_Your_Heart_to_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/047_A_Little_Talk_With_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/047_A_Little_Talk_With_Jesus.musicxml",
+        "sha256": "320652e1f9c4b858f60ab174b3faf9fbf029288ef3037bd728b382023dd75829",
+        "bytes": 159127,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/047_A_Little_Talk_With_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/048_Yield_Not_to_Temptation.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/048_Yield_Not_to_Temptation.musicxml",
+        "sha256": "0a41aa393b8d68ab33fe9780c979fee0f821ad5b3939f49846be11557f8517d8",
+        "bytes": 76513,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/048_Yield_Not_to_Temptation.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/049_Everybody_Ought_to_Love_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/049_Everybody_Ought_to_Love_Jesus.musicxml",
+        "sha256": "6887eea1f7ebbd6a803d6e0d4254d0c2c4ebec00d97679343947af4ec2fc4c11",
+        "bytes": 49783,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/049_Everybody_Ought_to_Love_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/050_Lovingly_Tenderly_Calling.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/050_Lovingly_Tenderly_Calling.musicxml",
+        "sha256": "54977837ec36ac9470379b463c3eae254a518cae7b528ef1db3400fb06ddb636",
+        "bytes": 100531,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/050_Lovingly_Tenderly_Calling.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/051_Two_Little_Eyes.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/051_Two_Little_Eyes.musicxml",
+        "sha256": "83ace4519fa5715370152636ff81d240b24d86b718a79730d06399e1b974bd04",
+        "bytes": 57470,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/051_Two_Little_Eyes.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/052_I_Dont_Have_to_Wait.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/052_I_Dont_Have_to_Wait.musicxml",
+        "sha256": "fe60c378a249fd9e50fce0e4f7e6498646eb9746ced6a7282e7297df0840d0ff",
+        "bytes": 97029,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/052_I_Dont_Have_to_Wait.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml",
+        "sha256": "8a9daa931eceb9806258dbe7e1222189515644ad4ebf07eca206f30513698a7d",
+        "bytes": 114209,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/054_By_the_Flags.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/054_By_the_Flags.musicxml",
+        "sha256": "8de190d53c9fe000217937daf42fd1c230df8fb10c76c06a6fd215cc5bbfd54f",
+        "bytes": 68905,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/054_By_the_Flags.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/055_Walking_in_the_Kings_Highway.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/055_Walking_in_the_Kings_Highway.musicxml",
+        "sha256": "42b88b2b6a03c26472440de8ed407f6ddb76dea811d2f2aa10ea478812ade3e1",
+        "bytes": 96715,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/055_Walking_in_the_Kings_Highway.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/056_All_for_Jesus.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/056_All_for_Jesus.musicxml",
+        "sha256": "d28fbf1177fd5d9042394af939fa6f035669137fc3e31b037b2b8686f63d28dc",
+        "bytes": 77603,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/056_All_for_Jesus.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml",
+        "sha256": "7017fa161fa33acd92de93bc110cb0ae860762d464d9d7139582315fa2dabd2c",
+        "bytes": 115924,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/058_Long_Ago_in_Old_Judea.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/058_Long_Ago_in_Old_Judea.musicxml",
+        "sha256": "49bf5396670b749db2f31cc49813050299447c1df99a61d5d31f43e013090f42",
+        "bytes": 95183,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/058_Long_Ago_in_Old_Judea.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/059_Smile.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/059_Smile.musicxml",
+        "sha256": "9de7b1c5ad481614ca68438c7287fdfe84fe5a4d7e22cf49a243479ec4ec8523",
+        "bytes": 82337,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/059_Smile.musicxml"
+      },
+      {
+        "kind": "score",
+        "language": "english",
+        "collection": "happy-songs-for-boys-and-girls",
+        "website_path": "musicxml/Happy Songs for Boys and Girls/060_I_Have_the_Joy.musicxml",
+        "path": "musicxml/English/_collections/Happy Songs for Boys and Girls/060_I_Have_the_Joy.musicxml",
+        "sha256": "53999df82059b57cbf9b966fa322afdfeca12362cf04c842c37e85ef47d5848b",
+        "bytes": 72063,
+        "url": "https://ormt03.github.io/SDA-HYMNAL/beta/musicxml/Happy%20Songs%20for%20Boys%20and%20Girls/060_I_Have_the_Joy.musicxml"
       }
     ],
     "archive": {
-      "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-full.zip",
-      "sha256": "f5ce0da8ddb17a6ea4c143c82b17c33707a8267662013f9eccbd4f38cc66e67e",
-      "bytes": 6154918
+      "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-full.zip",
+      "sha256": "adb8e8542147643e21397c18f89396d46f4d7c875866fbb85beb6da6a1766128",
+      "bytes": 6294850
     },
     "collections": [
       {
@@ -10607,9 +11207,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-both-lyrics-full.zip",
-          "sha256": "33fda497b40537936ac8ae209e391d40c6ea2002c790d43e714d338e68601d60",
-          "bytes": 1772689
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-both-lyrics-full.zip",
+          "sha256": "cf2b0f10db83c006dd57e5d6542645805d4d29fea9c2be91220369bec4f83711",
+          "bytes": 1781784
         }
       },
       {
@@ -10618,9 +11218,9 @@
           "scores": true
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-english-scores-full.zip",
-          "sha256": "493985b35826301c332eb78442f52279c28ee4ab34830793cf596283e0f06f33",
-          "bytes": 4879584
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-english-scores-full.zip",
+          "sha256": "6a2120b0de7fac54c0f76921f6c2659754bfb3222384ff332b539f11e9ab3701",
+          "bytes": 5019516
         }
       },
       {
@@ -10629,9 +11229,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-english-lyrics-full.zip",
-          "sha256": "565dae5079506a10f9805edb91d59b8040994c46c21d25edb034f63c675facdd",
-          "bytes": 1638725
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-english-lyrics-full.zip",
+          "sha256": "3fcc924e1f8d87aff79888bf6c33e769f24630dfad7caeee3563166a1571752a",
+          "bytes": 1647820
         }
       },
       {
@@ -10640,9 +11240,9 @@
           "scores": true
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-spanish-scores-full.zip",
-          "sha256": "92ff4fdef3913d939a36ec4d0d492c5530454aa1127c7c30d53cfe66694aad75",
-          "bytes": 2722736
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-spanish-scores-full.zip",
+          "sha256": "b113f2d3bd42cc43cef6a989c64152ce2a31ea4c44a4d19ad563bb4341217036",
+          "bytes": 2724515
         }
       },
       {
@@ -10651,9 +11251,9 @@
           "scores": false
         },
         "full": {
-          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-19-ff04525d3147b02e-spanish-lyrics-full.zip",
-          "sha256": "165219911c86429e5e04a3020bc918d98754af2054c63fcc52924cee585de5d0",
-          "bytes": 1581366
+          "url": "https://ormt03.github.io/SDA-HYMNAL/beta/releases/15.0-beta-20-507429ccb761f2af-spanish-lyrics-full.zip",
+          "sha256": "06be25bdca53c38ee451bedb5b652919576433d722f1cb8dd475789c7f7fcf0a",
+          "bytes": 1583145
         }
       }
     ]

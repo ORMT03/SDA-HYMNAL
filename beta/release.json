@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "id": "15.0-beta-19-ff04525d3147b02e",
-  "version": "15.0 beta 19",
+  "id": "15.0-beta-20-507429ccb761f2af",
+  "version": "15.0 beta 20",
   "files": [
     {
       "kind": "shell",
       "path": "index.html",
-      "sha256": "2f4e6deb7a660a4e974beab2883fa23969437422cb4e7e8331a2b235dd843f5d",
+      "sha256": "80b2ad91166e0c1df3d6b9823363ef18f12449403edd2f78798c2ec524a4d0f0",
       "bytes": 9825,
       "type": "text/html"
     },
@@ -34,14 +34,14 @@
     {
       "kind": "shell",
       "path": "offline-config.js",
-      "sha256": "a57b913a2e69d2902b6fc4696359e15029155cc7fabb9df3cb4312ccba0ba8ba",
+      "sha256": "d7eedad5cdf7f927b20d4f01fea93e4cb5f0654c7474c7d5ef8a90fafe7d6621",
       "bytes": 1241,
       "type": "text/javascript"
     },
     {
       "kind": "shell",
       "path": "manifest.json",
-      "sha256": "c1d8513e244cb45feb2f768d01dee741039c40f85bd9407c10d00eb4987b4a05",
+      "sha256": "5e96f985cc018549d8b4c9ab28a5e1cdafd2312dd30c07e500e7f9b6a16997cc",
       "bytes": 427,
       "type": "application/json"
     },
@@ -106,8 +106,8 @@
     },
     {
       "path": "scores.json",
-      "sha256": "ff0f749764dfd020c51a105e3274a11bbe1db022ff30d15eaf58c3bf768c605f",
-      "bytes": 79016,
+      "sha256": "6b29d23273c7d410f885113a0683e49fc4c19de71ae63c9b5a70cbee3c3e6d8c",
+      "bytes": 83280,
       "type": "application/json"
     },
     {
@@ -8947,6 +8947,276 @@
       "sha256": "84927d2844023b58151127dc8e6b172fa73c5c12385ce844d8c8c819ad587916",
       "bytes": 53530,
       "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/027_Faces_Bright.musicxml",
+      "sha256": "b286283731e99bbc830db5248fb865bb111b6f67df25ed4ef4b59b71708728bc",
+      "bytes": 158031,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/032_Sing_Along.musicxml",
+      "sha256": "4bbc2a3dd59dac592c51162a1d174e6d0e0a24c5b2111349c68f002b7eb403d1",
+      "bytes": 78041,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/033_Away_in_a_Manger.musicxml",
+      "sha256": "44530d8d026ca02a89dc64b5fb7352ef034becc32ce692a0104dedaa12bcd3a0",
+      "bytes": 82948,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/034_On_This_Happy_Day.musicxml",
+      "sha256": "bc5adf2bd0b9e662f42b554f3ff0ab3ca130e7940911b0b961117fe6dff88b97",
+      "bytes": 77173,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/035_Silent_Night_Holy_Night.musicxml",
+      "sha256": "6ff8c635abdadd4cbf8f69b6660c352e8235ddfdf214c48d244628d80dfa8754",
+      "bytes": 80601,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/036_O_Little_Town_of_Bethlehem.musicxml",
+      "sha256": "1e051ad48e1a1ff48aedcd7ac56fd9d0918e3a6f74e4a0bcaf6cb87f4cd85da9",
+      "bytes": 114688,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/037_Jesus_O_Yes_It_Is_Jesus.musicxml",
+      "sha256": "dadb52137d228e0e804392361250c4f65b3da64bd04da0d1e733e731d17a2724",
+      "bytes": 64954,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/038_The_Golden_Morning.musicxml",
+      "sha256": "f0820f6e33a982daffc3095efef416b54b35a9562bdb2250bd895be0946c9d81",
+      "bytes": 104356,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/039_When_He_Cometh.musicxml",
+      "sha256": "a52fe9dce51e73f6e557bf0afde0be9ac22049a9f65c9bf2288a03bf6b9cf46e",
+      "bytes": 87529,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/040_Lift_Up_the_Trumpet.musicxml",
+      "sha256": "e1cf9f71ac1fc5aa74d9bd383fa1428c1738e51e5a4f454577f34924df3c6962",
+      "bytes": 93714,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/041_Crowns_for_the_Children.musicxml",
+      "sha256": "6c4714da77dd683f1fa82d1ea3084dc15f1aa68762f78f404e2306f4b51b0d24",
+      "bytes": 92791,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/042_Listen_to_the_Voice_of_Jesus.musicxml",
+      "sha256": "70b7b534b1836e2a8c0764a2c24bfbf00304846bae8a0d90f1dc07a584ef103c",
+      "bytes": 81797,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/043_I_Will_Follow_Thee.musicxml",
+      "sha256": "d12a4e69842fec2959f87c9d5b0cce99c36f0b70b2728f3c0210716962682c21",
+      "bytes": 84811,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/044_Were_the_Rainy_Day_Brigade.musicxml",
+      "sha256": "1ab57ec8016f1666ddae90af42300e10145a594c7aa3fb143ddfb9c987f99cfe",
+      "bytes": 176366,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/045_Smile_and_Be_Cheery.musicxml",
+      "sha256": "2d958cded09f363912c94920af2d0138f730fe26fe34b40def903684693ad786",
+      "bytes": 117401,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/046_Give_Your_Heart_to_Jesus.musicxml",
+      "sha256": "ea78f63922d533998e32671bec3ee35995cd225825c04d5f23fcb82dc18acf3e",
+      "bytes": 58317,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/047_A_Little_Talk_With_Jesus.musicxml",
+      "sha256": "320652e1f9c4b858f60ab174b3faf9fbf029288ef3037bd728b382023dd75829",
+      "bytes": 159127,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/048_Yield_Not_to_Temptation.musicxml",
+      "sha256": "0a41aa393b8d68ab33fe9780c979fee0f821ad5b3939f49846be11557f8517d8",
+      "bytes": 76513,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/049_Everybody_Ought_to_Love_Jesus.musicxml",
+      "sha256": "6887eea1f7ebbd6a803d6e0d4254d0c2c4ebec00d97679343947af4ec2fc4c11",
+      "bytes": 49783,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/050_Lovingly_Tenderly_Calling.musicxml",
+      "sha256": "54977837ec36ac9470379b463c3eae254a518cae7b528ef1db3400fb06ddb636",
+      "bytes": 100531,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/051_Two_Little_Eyes.musicxml",
+      "sha256": "83ace4519fa5715370152636ff81d240b24d86b718a79730d06399e1b974bd04",
+      "bytes": 57470,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/052_I_Dont_Have_to_Wait.musicxml",
+      "sha256": "fe60c378a249fd9e50fce0e4f7e6498646eb9746ced6a7282e7297df0840d0ff",
+      "bytes": 97029,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/053_Hark_Tis_the_Shepherds_Voice.musicxml",
+      "sha256": "8a9daa931eceb9806258dbe7e1222189515644ad4ebf07eca206f30513698a7d",
+      "bytes": 114209,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/054_By_the_Flags.musicxml",
+      "sha256": "8de190d53c9fe000217937daf42fd1c230df8fb10c76c06a6fd215cc5bbfd54f",
+      "bytes": 68905,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/055_Walking_in_the_Kings_Highway.musicxml",
+      "sha256": "42b88b2b6a03c26472440de8ed407f6ddb76dea811d2f2aa10ea478812ade3e1",
+      "bytes": 96715,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/056_All_for_Jesus.musicxml",
+      "sha256": "d28fbf1177fd5d9042394af939fa6f035669137fc3e31b037b2b8686f63d28dc",
+      "bytes": 77603,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/057_Jesus_Wants_Me_for_a_Sunbeam.musicxml",
+      "sha256": "7017fa161fa33acd92de93bc110cb0ae860762d464d9d7139582315fa2dabd2c",
+      "bytes": 115924,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/058_Long_Ago_in_Old_Judea.musicxml",
+      "sha256": "49bf5396670b749db2f31cc49813050299447c1df99a61d5d31f43e013090f42",
+      "bytes": 95183,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/059_Smile.musicxml",
+      "sha256": "9de7b1c5ad481614ca68438c7287fdfe84fe5a4d7e22cf49a243479ec4ec8523",
+      "bytes": 82337,
+      "type": "application/vnd.recordare.musicxml+xml"
+    },
+    {
+      "kind": "score",
+      "collection": "happy-songs-for-boys-and-girls",
+      "language": "english",
+      "path": "musicxml/Happy Songs for Boys and Girls/060_I_Have_the_Joy.musicxml",
+      "sha256": "53999df82059b57cbf9b966fa322afdfeca12362cf04c842c37e85ef47d5848b",
+      "bytes": 72063,
+      "type": "application/vnd.recordare.musicxml+xml"
     }
   ],
   "additionalFiles": [
@@ -8966,8 +9236,8 @@
     },
     {
       "path": "collections.json",
-      "sha256": "9a4331de705076fc22693ec71aa629f2a15d9ee67971ad176d63cd0702bfd122",
-      "bytes": 208167,
+      "sha256": "73318f0745d16b60d9897c0fba2c7a706fb2cc52f89d689a2d4c96adbd8d2831",
+      "bytes": 216601,
       "type": "application/json"
     },
     {
@@ -8986,8 +9256,8 @@
       "collection": "happy-songs-for-boys-and-girls",
       "language": "english",
       "path": "collections/happy-songs-for-boys-and-girls.english.json",
-      "sha256": "b3e0bd3c8f56da0b9724ed8928656d4a2c597251936602784f9ab2f0322451cf",
-      "bytes": 26251,
+      "sha256": "770b506b69141ebcc5818458e30f743d458b8a168562f040470aae1138976715",
+      "bytes": 56690,
       "type": "application/json"
     },
     {
@@ -13940,183 +14210,189 @@
     }
   ],
   "full": {
-    "url": "releases/15.0-beta-19-ff04525d3147b02e-full.zip",
-    "sha256": "f5ce0da8ddb17a6ea4c143c82b17c33707a8267662013f9eccbd4f38cc66e67e",
-    "bytes": 6154918
+    "url": "releases/15.0-beta-20-507429ccb761f2af-full.zip",
+    "sha256": "adb8e8542147643e21397c18f89396d46f4d7c875866fbb85beb6da6a1766128",
+    "bytes": 6294850
   },
   "deltas": [
     {
-      "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "56146b67bd2725d6de25d228198d09d54d2d7a428928a0532c9b7b3ca8962bd6",
-      "bytes": 1694123,
+      "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "0c4cb6e1e34b2a8ac236d4671c520f6bafac408658f3299b3565b7dffe67a7e5",
+      "bytes": 1834055,
       "from": "15.0-beta-10-7e0865d27202292d"
     },
     {
-      "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11-e16f31a22bc0d640"
     },
     {
-      "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11.1-e3d1483975c5fdd7"
     },
     {
-      "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11.2-f4a32c1299828e07"
     },
     {
-      "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11.3-1ebe6a7739365d54"
     },
     {
-      "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11.4-c4adf62133dfbb25"
     },
     {
-      "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "fb124228b21315bd596263d89b83443733b3536f6d631399224581eba4a90c75",
-      "bytes": 1590345,
+      "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "1cd0e0552eb1bba1008d5b49d97450a2786b4d86d5d73a578e3487f588b3c0f8",
+      "bytes": 1730277,
       "from": "15.0-beta-11.5-15c5bc85468b17af"
     },
     {
-      "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7be6561af151f7d688a489e896120e37db279acf34966f75644cd6d736ef1748",
-      "bytes": 1407509,
+      "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "83261e141171e6a3741a5c0ff9bb330bc06888681b95b8e7dab1ff3394fedd15",
+      "bytes": 1547441,
       "from": "15.0-beta-12-b4cf091770b19349"
     },
     {
-      "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "0fe206b9b7ad51c522ccf0ad5d46b61ee7a9a50e35d134f9843159e1c2cad131",
-      "bytes": 1064688,
+      "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "5f68bcf83d0b3623617c1a6b7a4bb666f3db6896237d550bad2ff106f05dc458",
+      "bytes": 1204620,
       "from": "15.0-beta-12.1-93a4f66b4145e15a"
     },
     {
-      "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "aa9cf62da7f70f549ec5b597c8df75afc01fe13ed4e5b0414b6beaf63b055e1a",
-      "bytes": 858458,
+      "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "053776ca2f0918742ddf0f8953e384fc8f48b2f26adbdae7f97807cf86a32b23",
+      "bytes": 998390,
       "from": "15.0-beta-13-48271f712b9e3c14"
     },
     {
-      "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "2740cee426bee395b110305c8a827874c159449eb427a0ee16893943138ebd17",
-      "bytes": 754539,
+      "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "247e53ff2350cc93f1bed6acaa0b2069ee0e5da45a9adf9671fed70feff7201b",
+      "bytes": 894471,
       "from": "15.0-beta-14-216aaa8f63fba442"
     },
     {
-      "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "29b62b75395096bcd798e74eeb173e510cd3628e5b2367ff0a09d22bce03f538",
-      "bytes": 739224,
+      "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "d9cda541443d04becbafdd1aa18d632d90c342c7db4cbde6ceb23918dec5ed47",
+      "bytes": 879156,
       "from": "15.0-beta-15-a675865dc80e6d5b"
     },
     {
-      "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "61ce967690b49d2f8d0937c130abf29a713560c8a62331d604343347c6ccaa9e",
-      "bytes": 531523,
+      "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "893748c673b3a9735c00a4622e64f4e3457a0424f58b9a87436ac4111ea6e9d9",
+      "bytes": 671455,
       "from": "15.0-beta-16-d838c1b51cda135a"
     },
     {
-      "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "2c3668f494f60cf334e5eceefc8c8f06b14bb566ea5a905844fe2f8db1b5dcb9",
-      "bytes": 112164,
+      "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "095c818e401a3bd2891e417d2c700b6ab5b1bb5be6b8af2842ffd42ee5502d9f",
+      "bytes": 252096,
       "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
     },
     {
-      "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "b6dd815a90866d91686c4f8e65a42832be535c90bef6bf9d5129bbd65b6df71d",
-      "bytes": 80407,
+      "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "fa10fb3e920d98edfcb3659e94b1e6cd55384cf68b3ea663571ee7a855ade795",
+      "bytes": 220339,
       "from": "15.0-beta-18-1752d41237ff9750"
     },
     {
-      "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "9a51c9d50f8995599af40b05c37937a21551aa178a7352f0c66cdd1ca173513f",
-      "bytes": 2387991,
+      "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "0eaf32699da471d6d7cc467525b934734821a25b329b33f00e58b522c8f1e9ce",
+      "bytes": 194482,
+      "from": "15.0-beta-19-ff04525d3147b02e"
+    },
+    {
+      "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "896eb51d1a5e449e4978d7c76371b31a0ff8fa185253975572d9a3d86f960bb7",
+      "bytes": 2527923,
       "from": "15.0-beta-2-1c1f552371cced97"
     },
     {
-      "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-3-339e25a4e865b114"
     },
     {
-      "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-3-989387b733c6badb"
     },
     {
-      "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-4-2245920ec0cdd450"
     },
     {
-      "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-4-56f5d97241df4946"
     },
     {
-      "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-4-b4c2144cf2a23376"
     },
     {
-      "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-5-ed450d07f3882730"
     },
     {
-      "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-6-c279eb31299a4e19"
     },
     {
-      "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-7-ba9143f0de358df2"
     },
     {
-      "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-7-e93b68fc275af191"
     },
     {
-      "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-8-34bfab34756b6b4c"
     },
     {
-      "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-8-f5486abad0e7a652"
     },
     {
-      "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "7c03e6af5640e8639cc47b3ff9a931930564c8ec4c2ceb35d4d8aeb79b24c45f",
-      "bytes": 1879984,
+      "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "26c40c241416402b81d59dce9c07be3f2e80f8a240cbe84edf543be92465f725",
+      "bytes": 2019916,
       "from": "15.0-beta-9-22469958f5e8bd36"
     },
     {
-      "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-delta.zip",
-      "sha256": "46b9e977e9a57e1dd520e8273bd78859677dc21bc8466214b59d0b61a97522f3",
-      "bytes": 2400656,
+      "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-delta.zip",
+      "sha256": "bec661acfad5fe9147e8430e71705301b5d78dacb375872ea07849d76abbb435",
+      "bytes": 2540588,
       "from": "legacy-15.0-beta-1.1-2185981ac774"
     }
   ],
@@ -14127,183 +14403,189 @@
         "scores": false
       },
       "full": {
-        "url": "releases/15.0-beta-19-ff04525d3147b02e-both-lyrics-full.zip",
-        "sha256": "33fda497b40537936ac8ae209e391d40c6ea2002c790d43e714d338e68601d60",
-        "bytes": 1772689
+        "url": "releases/15.0-beta-20-507429ccb761f2af-both-lyrics-full.zip",
+        "sha256": "cf2b0f10db83c006dd57e5d6542645805d4d29fea9c2be91220369bec4f83711",
+        "bytes": 1781784
       },
       "deltas": [
         {
-          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "aaf327fc9fd61b23b95d8560c8a12d15ad157f4b14d834bce69cf33b1cb8174e",
-          "bytes": 391582,
+          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "98fc0d7895d8e51dd3aa301ebfd94919efffc9ec91032919ffa057007fa140b2",
+          "bytes": 400677,
           "from": "15.0-beta-10-7e0865d27202292d"
         },
         {
-          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11-e16f31a22bc0d640"
         },
         {
-          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11.1-e3d1483975c5fdd7"
         },
         {
-          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11.2-f4a32c1299828e07"
         },
         {
-          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11.3-1ebe6a7739365d54"
         },
         {
-          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11.4-c4adf62133dfbb25"
         },
         {
-          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "2dce9f6f26651ddf84c94feae61b03f7f16e7723809e5d18ab6dc0edade3bda5",
-          "bytes": 391361,
+          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "2093c146687d649745c590c5ae8306a986d15ab79a98c88e092705ba734d7d5c",
+          "bytes": 400456,
           "from": "15.0-beta-11.5-15c5bc85468b17af"
         },
         {
-          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "25b08688c9625842cbef9bd5fcd3555f4c1a68d1e216665982d5250f37b889b9",
-          "bytes": 208525,
+          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "9f52a57082ab369a566c26269bafe5ef9b4d594044ba9d72cf2040c9ab5d17e4",
+          "bytes": 217620,
           "from": "15.0-beta-12-b4cf091770b19349"
         },
         {
-          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "07af9124be9cf0faec33709ea00fa6f430cdf6c6be77a0ac8cd4c62746840cfd",
-          "bytes": 203608,
+          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "fa375da16f67aff39a01c2e8569e7f4b4f0ccbfc8a65b63b48d65a823a152e23",
+          "bytes": 212703,
           "from": "15.0-beta-12.1-93a4f66b4145e15a"
         },
         {
-          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "07af9124be9cf0faec33709ea00fa6f430cdf6c6be77a0ac8cd4c62746840cfd",
-          "bytes": 203608,
+          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "fa375da16f67aff39a01c2e8569e7f4b4f0ccbfc8a65b63b48d65a823a152e23",
+          "bytes": 212703,
           "from": "15.0-beta-13-48271f712b9e3c14"
         },
         {
-          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "07af9124be9cf0faec33709ea00fa6f430cdf6c6be77a0ac8cd4c62746840cfd",
-          "bytes": 203608,
+          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "fa375da16f67aff39a01c2e8569e7f4b4f0ccbfc8a65b63b48d65a823a152e23",
+          "bytes": 212703,
           "from": "15.0-beta-14-216aaa8f63fba442"
         },
         {
-          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "801f4dad06a6fe3447ee23960e54af49ded55f83ffba8f72a8feba056faf3608",
-          "bytes": 188293,
+          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "aa30117df4ac925ab7cda6aee9f56326504796686351aa824c0c3b30835e3348",
+          "bytes": 197388,
           "from": "15.0-beta-15-a675865dc80e6d5b"
         },
         {
-          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "801f4dad06a6fe3447ee23960e54af49ded55f83ffba8f72a8feba056faf3608",
-          "bytes": 188293,
+          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "aa30117df4ac925ab7cda6aee9f56326504796686351aa824c0c3b30835e3348",
+          "bytes": 197388,
           "from": "15.0-beta-16-d838c1b51cda135a"
         },
         {
-          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
         },
         {
-          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-18-1752d41237ff9750"
         },
         {
-          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "a64e2ec1038a826c1a3a389ade51c1217ab42ffa3f4b0445ae084ed6c4d3511e",
-          "bytes": 1057870,
+          "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
+          "from": "15.0-beta-19-ff04525d3147b02e"
+        },
+        {
+          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "be503e73769d35105a80ce1274d87f949122ebc1e9988288bcb448899367e973",
+          "bytes": 1066965,
           "from": "15.0-beta-2-1c1f552371cced97"
         },
         {
-          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-3-339e25a4e865b114"
         },
         {
-          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-3-989387b733c6badb"
         },
         {
-          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-4-2245920ec0cdd450"
         },
         {
-          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-4-56f5d97241df4946"
         },
         {
-          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-4-b4c2144cf2a23376"
         },
         {
-          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-5-ed450d07f3882730"
         },
         {
-          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-6-c279eb31299a4e19"
         },
         {
-          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-7-ba9143f0de358df2"
         },
         {
-          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-7-e93b68fc275af191"
         },
         {
-          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-8-34bfab34756b6b4c"
         },
         {
-          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-8-f5486abad0e7a652"
         },
         {
-          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "4e4554b7957fcff7912d1006d32b4edc5fcde1038f4789cd93fb8dedacdcaa9e",
-          "bytes": 549863,
+          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "ba2d2668cef6cdbba02232a56102cef8d9b29852526e9df15e0a1f1e49267c6a",
+          "bytes": 558958,
           "from": "15.0-beta-9-22469958f5e8bd36"
         },
         {
-          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-both-lyrics-delta.zip",
-          "sha256": "1cdac3bbe911680a352d7b6f4abdb83196bbc33bdf42a283263caa8591f479e8",
-          "bytes": 1070535,
+          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-both-lyrics-delta.zip",
+          "sha256": "86e88ebc399407e042e71fb11c7e84c0b9f75de355a87ed35eae0f6107221928",
+          "bytes": 1079630,
           "from": "legacy-15.0-beta-1.1-2185981ac774"
         }
       ]
@@ -14314,183 +14596,189 @@
         "scores": true
       },
       "full": {
-        "url": "releases/15.0-beta-19-ff04525d3147b02e-english-scores-full.zip",
-        "sha256": "493985b35826301c332eb78442f52279c28ee4ab34830793cf596283e0f06f33",
-        "bytes": 4879584
+        "url": "releases/15.0-beta-20-507429ccb761f2af-english-scores-full.zip",
+        "sha256": "6a2120b0de7fac54c0f76921f6c2659754bfb3222384ff332b539f11e9ab3701",
+        "bytes": 5019516
       },
       "deltas": [
         {
-          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "30d15390fcd2b13960231c83dca0346eabadb2cecfd08256ec72238764006f4b",
-          "bytes": 418789,
+          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "4148d15e3313d66c7d5a6c74c0923634ac7befc5de8a1fab878d53725113a840",
+          "bytes": 558721,
           "from": "15.0-beta-10-7e0865d27202292d"
         },
         {
-          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11-e16f31a22bc0d640"
         },
         {
-          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11.1-e3d1483975c5fdd7"
         },
         {
-          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11.2-f4a32c1299828e07"
         },
         {
-          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11.3-1ebe6a7739365d54"
         },
         {
-          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11.4-c4adf62133dfbb25"
         },
         {
-          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "07191eba015d3a0ef8e55795b01d2bd44a9ae7743198b417a3d718076aac3397",
-          "bytes": 315232,
+          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "ad3721694fc76cd574f810d851a30b6457e8ea91afad08adbf0417716ce8f372",
+          "bytes": 455164,
           "from": "15.0-beta-11.5-15c5bc85468b17af"
         },
         {
-          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "a7cba16d2ebfcba57ace58f05550c6ac74793acbeb4aba979ec79fadc6d8eafb",
-          "bytes": 132396,
+          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "1ae59ad66f3f53e381522ed2ce3ac561ed51a61f502fad95f0bff43625083fa6",
+          "bytes": 272328,
           "from": "15.0-beta-12-b4cf091770b19349"
         },
         {
-          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f5384c0fa8e946d0ce657014fbb3f8f6ce718ecf5ce50656fc22cb0df19ec875",
-          "bytes": 127479,
+          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "6020d2bc00dcf0b539b1f01ede1f766a5288ece162b4859871963f0b573297ed",
+          "bytes": 267411,
           "from": "15.0-beta-12.1-93a4f66b4145e15a"
         },
         {
-          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f5384c0fa8e946d0ce657014fbb3f8f6ce718ecf5ce50656fc22cb0df19ec875",
-          "bytes": 127479,
+          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "6020d2bc00dcf0b539b1f01ede1f766a5288ece162b4859871963f0b573297ed",
+          "bytes": 267411,
           "from": "15.0-beta-13-48271f712b9e3c14"
         },
         {
-          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f5384c0fa8e946d0ce657014fbb3f8f6ce718ecf5ce50656fc22cb0df19ec875",
-          "bytes": 127479,
+          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "6020d2bc00dcf0b539b1f01ede1f766a5288ece162b4859871963f0b573297ed",
+          "bytes": 267411,
           "from": "15.0-beta-14-216aaa8f63fba442"
         },
         {
-          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "2c3668f494f60cf334e5eceefc8c8f06b14bb566ea5a905844fe2f8db1b5dcb9",
-          "bytes": 112164,
+          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "095c818e401a3bd2891e417d2c700b6ab5b1bb5be6b8af2842ffd42ee5502d9f",
+          "bytes": 252096,
           "from": "15.0-beta-15-a675865dc80e6d5b"
         },
         {
-          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "2c3668f494f60cf334e5eceefc8c8f06b14bb566ea5a905844fe2f8db1b5dcb9",
-          "bytes": 112164,
+          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "095c818e401a3bd2891e417d2c700b6ab5b1bb5be6b8af2842ffd42ee5502d9f",
+          "bytes": 252096,
           "from": "15.0-beta-16-d838c1b51cda135a"
         },
         {
-          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "2c3668f494f60cf334e5eceefc8c8f06b14bb566ea5a905844fe2f8db1b5dcb9",
-          "bytes": 112164,
+          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "095c818e401a3bd2891e417d2c700b6ab5b1bb5be6b8af2842ffd42ee5502d9f",
+          "bytes": 252096,
           "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
         },
         {
-          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "b6dd815a90866d91686c4f8e65a42832be535c90bef6bf9d5129bbd65b6df71d",
-          "bytes": 80407,
+          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "fa10fb3e920d98edfcb3659e94b1e6cd55384cf68b3ea663571ee7a855ade795",
+          "bytes": 220339,
           "from": "15.0-beta-18-1752d41237ff9750"
         },
         {
-          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "b1eecb0d37dd945b0366a4a02698bf0e8a66b6d698593a52dc80ae53da6cca16",
-          "bytes": 1112657,
+          "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "0eaf32699da471d6d7cc467525b934734821a25b329b33f00e58b522c8f1e9ce",
+          "bytes": 194482,
+          "from": "15.0-beta-19-ff04525d3147b02e"
+        },
+        {
+          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "c59d34b9522bbdb8dd0f5cf60947e70ba6c10437f1ad14d78dcd58a750fb99b7",
+          "bytes": 1252589,
           "from": "15.0-beta-2-1c1f552371cced97"
         },
         {
-          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-3-339e25a4e865b114"
         },
         {
-          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-3-989387b733c6badb"
         },
         {
-          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-4-2245920ec0cdd450"
         },
         {
-          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-4-56f5d97241df4946"
         },
         {
-          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-4-b4c2144cf2a23376"
         },
         {
-          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-5-ed450d07f3882730"
         },
         {
-          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-6-c279eb31299a4e19"
         },
         {
-          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-7-ba9143f0de358df2"
         },
         {
-          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-7-e93b68fc275af191"
         },
         {
-          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-8-34bfab34756b6b4c"
         },
         {
-          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-8-f5486abad0e7a652"
         },
         {
-          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "f7e734985b51ebbc84a4302c9ba595119064f8f7923f4eae82e57ee9499176ea",
-          "bytes": 604650,
+          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "3d4385051b611ae881b02329121d71d87060e84aec49f5f47b67cf9849490893",
+          "bytes": 744582,
           "from": "15.0-beta-9-22469958f5e8bd36"
         },
         {
-          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-english-scores-delta.zip",
-          "sha256": "109989d3245fecde08bd81f9fbfbc5addfabd3c2f4f5ed9b55d84e24108397b8",
-          "bytes": 1125322,
+          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-english-scores-delta.zip",
+          "sha256": "9746c15912af5f97e030d8a1efee8f734270e53a3d70d178fcd76279df6fc8a1",
+          "bytes": 1265254,
           "from": "legacy-15.0-beta-1.1-2185981ac774"
         }
       ]
@@ -14501,183 +14789,189 @@
         "scores": false
       },
       "full": {
-        "url": "releases/15.0-beta-19-ff04525d3147b02e-english-lyrics-full.zip",
-        "sha256": "565dae5079506a10f9805edb91d59b8040994c46c21d25edb034f63c675facdd",
-        "bytes": 1638725
+        "url": "releases/15.0-beta-20-507429ccb761f2af-english-lyrics-full.zip",
+        "sha256": "3fcc924e1f8d87aff79888bf6c33e769f24630dfad7caeee3563166a1571752a",
+        "bytes": 1647820
       },
       "deltas": [
         {
-          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-10-7e0865d27202292d"
         },
         {
-          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11-e16f31a22bc0d640"
         },
         {
-          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11.1-e3d1483975c5fdd7"
         },
         {
-          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11.2-f4a32c1299828e07"
         },
         {
-          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11.3-1ebe6a7739365d54"
         },
         {
-          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11.4-c4adf62133dfbb25"
         },
         {
-          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "c2092295a532d9d91adc011dc271f49a80aabb30bda2c1283a4b7f00af2e10c3",
-          "bytes": 257618,
+          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "230c448f95ed54c7146be7d15b995e95980d031815d3f7d5d52a5fbf7d625588",
+          "bytes": 266713,
           "from": "15.0-beta-11.5-15c5bc85468b17af"
         },
         {
-          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "e47dd2256e7fe76122f01f2a6dc97851bbbd9d6329ea49ae0ce6ccd7df216ee5",
-          "bytes": 74782,
+          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6489da46ef33f70125a4b6af913a7527bb5e7222ab620e6158e4d53d40a8a28e",
+          "bytes": 83877,
           "from": "15.0-beta-12-b4cf091770b19349"
         },
         {
-          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "79c27e648a0b77ad418c3eacccab5e450b3a3eeca092763cfe65daf52f6aae3c",
-          "bytes": 69865,
+          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "10c0aa1658beb7875d705deb0ff7897a0e42e73dc3f425da022b66eae54a31e7",
+          "bytes": 78960,
           "from": "15.0-beta-12.1-93a4f66b4145e15a"
         },
         {
-          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "79c27e648a0b77ad418c3eacccab5e450b3a3eeca092763cfe65daf52f6aae3c",
-          "bytes": 69865,
+          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "10c0aa1658beb7875d705deb0ff7897a0e42e73dc3f425da022b66eae54a31e7",
+          "bytes": 78960,
           "from": "15.0-beta-13-48271f712b9e3c14"
         },
         {
-          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "79c27e648a0b77ad418c3eacccab5e450b3a3eeca092763cfe65daf52f6aae3c",
-          "bytes": 69865,
+          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "10c0aa1658beb7875d705deb0ff7897a0e42e73dc3f425da022b66eae54a31e7",
+          "bytes": 78960,
           "from": "15.0-beta-14-216aaa8f63fba442"
         },
         {
-          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-15-a675865dc80e6d5b"
         },
         {
-          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-16-d838c1b51cda135a"
         },
         {
-          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
         },
         {
-          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "d098c8a97f85051758fbaacb79908cadb213d36c99ef514391ba2e6b20955b9a",
-          "bytes": 54550,
+          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
           "from": "15.0-beta-18-1752d41237ff9750"
         },
         {
-          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "9fdc19de3880f00874c8ad9856e5cb75cb4558b128e91f4e93ecefe02411daa7",
-          "bytes": 923906,
+          "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "6d1696967a1d4b61343f126a4bde26375fa215b8e250233a0a75c8645124d4c9",
+          "bytes": 63645,
+          "from": "15.0-beta-19-ff04525d3147b02e"
+        },
+        {
+          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "c189c0604f5f99a51db7117c209332d2732f062d58ed80c0412f3da3192df3b2",
+          "bytes": 933001,
           "from": "15.0-beta-2-1c1f552371cced97"
         },
         {
-          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-3-339e25a4e865b114"
         },
         {
-          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-3-989387b733c6badb"
         },
         {
-          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-4-2245920ec0cdd450"
         },
         {
-          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-4-56f5d97241df4946"
         },
         {
-          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-4-b4c2144cf2a23376"
         },
         {
-          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-5-ed450d07f3882730"
         },
         {
-          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-6-c279eb31299a4e19"
         },
         {
-          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-7-ba9143f0de358df2"
         },
         {
-          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-7-e93b68fc275af191"
         },
         {
-          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-8-34bfab34756b6b4c"
         },
         {
-          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-8-f5486abad0e7a652"
         },
         {
-          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "bcbb84231f815e736547778a56cdea553a155166e7aff755cafe9629f9a2c391",
-          "bytes": 415899,
+          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "4c0615f86f5c1fdd89995c5161cb42b85fed6e0f69c1f3194f04dbcd7b509a17",
+          "bytes": 424994,
           "from": "15.0-beta-9-22469958f5e8bd36"
         },
         {
-          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-english-lyrics-delta.zip",
-          "sha256": "2ba32cce6f6ac618dbde852dff7a807334ed9a060ae1cc4de3cdad0d1785bbc8",
-          "bytes": 936571,
+          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-english-lyrics-delta.zip",
+          "sha256": "e7f413d39c53233ebae1452d12665c6a872d1537d026ca4ef2fe9ba448b1dddb",
+          "bytes": 945666,
           "from": "legacy-15.0-beta-1.1-2185981ac774"
         }
       ]
@@ -14688,183 +14982,189 @@
         "scores": true
       },
       "full": {
-        "url": "releases/15.0-beta-19-ff04525d3147b02e-spanish-scores-full.zip",
-        "sha256": "92ff4fdef3913d939a36ec4d0d492c5530454aa1127c7c30d53cfe66694aad75",
-        "bytes": 2722736
+        "url": "releases/15.0-beta-20-507429ccb761f2af-spanish-scores-full.zip",
+        "sha256": "b113f2d3bd42cc43cef6a989c64152ce2a31ea4c44a4d19ad563bb4341217036",
+        "bytes": 2724515
       },
       "deltas": [
         {
-          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "43377613364a67ae92f9899a4b35bbcd606276a8f6a530bae591150d97dd2928",
-          "bytes": 1521159,
+          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "c5f5456fa08a3bf2e2b75e9fa8f3c7f0f5905c68abfcccf2e4f5c8852c27c8a3",
+          "bytes": 1522938,
           "from": "15.0-beta-10-7e0865d27202292d"
         },
         {
-          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11-e16f31a22bc0d640"
         },
         {
-          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11.1-e3d1483975c5fdd7"
         },
         {
-          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11.2-f4a32c1299828e07"
         },
         {
-          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11.3-1ebe6a7739365d54"
         },
         {
-          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11.4-c4adf62133dfbb25"
         },
         {
-          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ed72a1261f7ec439afb4d4fabfb187bc3dc9b3679d8a61a55d369188c178a31c",
-          "bytes": 1520938,
+          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "cb2d8b1ca073ddd303e58858cdf315c7ab4e8699e6ab20315242ae0fc972592d",
+          "bytes": 1522717,
           "from": "15.0-beta-11.5-15c5bc85468b17af"
         },
         {
-          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "5194546d8f37e08db79d1670317801c77a7fba1fc3014605bf879f0d1555b677",
-          "bytes": 1338102,
+          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "328666bb24939680a2b6885a079ff26891c83cbf367b34ff8178ce77c0e390c0",
+          "bytes": 1339881,
           "from": "15.0-beta-12-b4cf091770b19349"
         },
         {
-          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "fb4dbdc20eb22e4a00d615e93a15b653a761d1ac0b030c3afcc1fe6485c00570",
-          "bytes": 1000198,
+          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "0610066cc244e4d184a202d7e2f2a4ac61e3466710cc3702e11797f77c6fdf9d",
+          "bytes": 1001977,
           "from": "15.0-beta-12.1-93a4f66b4145e15a"
         },
         {
-          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "bc294ddc6d6c97780a3947a1ce14453f15196a95724e4a6bd8f142fc814c4eb8",
-          "bytes": 793968,
+          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "8a1080128fb3b0989dfae7a02c8fd18a62dbafda619e6f1bdb95c9cc8e47a158",
+          "bytes": 795747,
           "from": "15.0-beta-13-48271f712b9e3c14"
         },
         {
-          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "ac788bd4459630a07547ca337ac8c8c852efbe9d8a3d957d320eed9041728692",
-          "bytes": 690049,
+          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "d02172314e5baae547337656a72f0c018620f4e5ea7bc95e8d5f8a6e23bc89d8",
+          "bytes": 691828,
           "from": "15.0-beta-14-216aaa8f63fba442"
         },
         {
-          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "d833f5c1b65f0d2a8f37059f268efcd01b38018242376b3504d7d1bd0943e3c8",
-          "bytes": 674734,
+          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "b0c73bd406c9e6faa2249e02951c413c8c76afcc330d26f75ff003942a853662",
+          "bytes": 676513,
           "from": "15.0-beta-15-a675865dc80e6d5b"
         },
         {
-          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "6f34e70637e1b28209e307b1ce418f793f34581c0b07e94ada19d88c505c4bfa",
-          "bytes": 467033,
+          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "59e700fa0879bb0d6dd1939c0f04adcbbd30270be631605a1c9906fbfeb9a64e",
+          "bytes": 468812,
           "from": "15.0-beta-16-d838c1b51cda135a"
         },
         {
-          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "605c6c01fb0b6ec697e82779327280a9006fa9126599e146aa6d3506dd45e696",
-          "bytes": 47674,
+          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
           "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
         },
         {
-          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "605c6c01fb0b6ec697e82779327280a9006fa9126599e146aa6d3506dd45e696",
-          "bytes": 47674,
+          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
           "from": "15.0-beta-18-1752d41237ff9750"
         },
         {
-          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "922fd72acc00f71e12b49b45bbd272c336fd4a44651b1af6195a759ac7e16108",
-          "bytes": 2187447,
+          "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
+          "from": "15.0-beta-19-ff04525d3147b02e"
+        },
+        {
+          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "7d18035c4e0f5960f20bdebd1e4845069fad9d7cce6d984ecc8c830c431bca14",
+          "bytes": 2189226,
           "from": "15.0-beta-2-1c1f552371cced97"
         },
         {
-          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-3-339e25a4e865b114"
         },
         {
-          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-3-989387b733c6badb"
         },
         {
-          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-4-2245920ec0cdd450"
         },
         {
-          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-4-56f5d97241df4946"
         },
         {
-          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-4-b4c2144cf2a23376"
         },
         {
-          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-5-ed450d07f3882730"
         },
         {
-          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-6-c279eb31299a4e19"
         },
         {
-          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-7-ba9143f0de358df2"
         },
         {
-          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-7-e93b68fc275af191"
         },
         {
-          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-8-34bfab34756b6b4c"
         },
         {
-          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-8-f5486abad0e7a652"
         },
         {
-          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "40217ff4c216eedf3b1677f94f6e017a49ec126a4f73203021603db4831e89ed",
-          "bytes": 1679440,
+          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "2a8c08771ac0faed67edc6ae21e5f1e0e95a577d71490b0904821113701acc13",
+          "bytes": 1681219,
           "from": "15.0-beta-9-22469958f5e8bd36"
         },
         {
-          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-spanish-scores-delta.zip",
-          "sha256": "1685332bbaa728fded995a1def85ef23f0b30340f174b409044ae5159471d816",
-          "bytes": 2200112,
+          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-spanish-scores-delta.zip",
+          "sha256": "0bc83558a39ae871b7a9798d50b8ba6ea49d5b90a80381e74da2d2cf290b9d61",
+          "bytes": 2201891,
           "from": "legacy-15.0-beta-1.1-2185981ac774"
         }
       ]
@@ -14875,183 +15175,189 @@
         "scores": false
       },
       "full": {
-        "url": "releases/15.0-beta-19-ff04525d3147b02e-spanish-lyrics-full.zip",
-        "sha256": "165219911c86429e5e04a3020bc918d98754af2054c63fcc52924cee585de5d0",
-        "bytes": 1581366
+        "url": "releases/15.0-beta-20-507429ccb761f2af-spanish-lyrics-full.zip",
+        "sha256": "06be25bdca53c38ee451bedb5b652919576433d722f1cb8dd475789c7f7fcf0a",
+        "bytes": 1583145
       },
       "deltas": [
         {
-          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ff52548fb1dd512f47a51728bebb91b1de8126473b3a1788bdc77e2be39a427c",
-          "bytes": 379789,
+          "url": "releases/15.0-beta-10-7e0865d27202292d--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "79aa71513e29d1eeb684f3cc61e70215b091f22caeda2f0f48a790cbec1e12f9",
+          "bytes": 381568,
           "from": "15.0-beta-10-7e0865d27202292d"
         },
         {
-          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11-e16f31a22bc0d640--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11-e16f31a22bc0d640"
         },
         {
-          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11.1-e3d1483975c5fdd7--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11.1-e3d1483975c5fdd7"
         },
         {
-          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11.2-f4a32c1299828e07--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11.2-f4a32c1299828e07"
         },
         {
-          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11.3-1ebe6a7739365d54--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11.3-1ebe6a7739365d54"
         },
         {
-          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11.4-c4adf62133dfbb25--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11.4-c4adf62133dfbb25"
         },
         {
-          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ddb4dc54a2584e8c5fbc976417c47d082cf8fd37e1ba2fb33a077c4fc620d4b3",
-          "bytes": 379568,
+          "url": "releases/15.0-beta-11.5-15c5bc85468b17af--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "8c2a9598d8346916ce8c9cdb25c150a964e09b400fc6a72786cc819666d6c5fb",
+          "bytes": 381347,
           "from": "15.0-beta-11.5-15c5bc85468b17af"
         },
         {
-          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "c28912d9dbbdd891f8c49689ef053d4b69956f991f3d85cd5f9eac49ad690707",
-          "bytes": 196732,
+          "url": "releases/15.0-beta-12-b4cf091770b19349--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "d864fc69df01e651a902976b24b27736d9daf8be2db7dc08672fbadecc715a1a",
+          "bytes": 198511,
           "from": "15.0-beta-12-b4cf091770b19349"
         },
         {
-          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "c28912d9dbbdd891f8c49689ef053d4b69956f991f3d85cd5f9eac49ad690707",
-          "bytes": 196732,
+          "url": "releases/15.0-beta-12.1-93a4f66b4145e15a--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "d864fc69df01e651a902976b24b27736d9daf8be2db7dc08672fbadecc715a1a",
+          "bytes": 198511,
           "from": "15.0-beta-12.1-93a4f66b4145e15a"
         },
         {
-          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "c28912d9dbbdd891f8c49689ef053d4b69956f991f3d85cd5f9eac49ad690707",
-          "bytes": 196732,
+          "url": "releases/15.0-beta-13-48271f712b9e3c14--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "d864fc69df01e651a902976b24b27736d9daf8be2db7dc08672fbadecc715a1a",
+          "bytes": 198511,
           "from": "15.0-beta-13-48271f712b9e3c14"
         },
         {
-          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "c28912d9dbbdd891f8c49689ef053d4b69956f991f3d85cd5f9eac49ad690707",
-          "bytes": 196732,
+          "url": "releases/15.0-beta-14-216aaa8f63fba442--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "d864fc69df01e651a902976b24b27736d9daf8be2db7dc08672fbadecc715a1a",
+          "bytes": 198511,
           "from": "15.0-beta-14-216aaa8f63fba442"
         },
         {
-          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "19b112f01398b439080bfad40b781540a5bab3c9484d5ec98db13eb529d96bb5",
-          "bytes": 181417,
+          "url": "releases/15.0-beta-15-a675865dc80e6d5b--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "292906dc7d9d73cbede431ec3a3c4ec91808fde577a5c5450c39c795b708396b",
+          "bytes": 183196,
           "from": "15.0-beta-15-a675865dc80e6d5b"
         },
         {
-          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "19b112f01398b439080bfad40b781540a5bab3c9484d5ec98db13eb529d96bb5",
-          "bytes": 181417,
+          "url": "releases/15.0-beta-16-d838c1b51cda135a--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "292906dc7d9d73cbede431ec3a3c4ec91808fde577a5c5450c39c795b708396b",
+          "bytes": 183196,
           "from": "15.0-beta-16-d838c1b51cda135a"
         },
         {
-          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "605c6c01fb0b6ec697e82779327280a9006fa9126599e146aa6d3506dd45e696",
-          "bytes": 47674,
+          "url": "releases/15.0-beta-17-e2bf2ed8fc7b7d2c--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
           "from": "15.0-beta-17-e2bf2ed8fc7b7d2c"
         },
         {
-          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "605c6c01fb0b6ec697e82779327280a9006fa9126599e146aa6d3506dd45e696",
-          "bytes": 47674,
+          "url": "releases/15.0-beta-18-1752d41237ff9750--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
           "from": "15.0-beta-18-1752d41237ff9750"
         },
         {
-          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "ba9b86a1dc0bf96b61d4618ae2855981de5dc8ed1236f4b57287223429ce3fe0",
-          "bytes": 1046077,
+          "url": "releases/15.0-beta-19-ff04525d3147b02e--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "88c56381a506db4b9eb48b073d3dc8e14c4cf35cfe48dda63a43c6b86c2fa62a",
+          "bytes": 49453,
+          "from": "15.0-beta-19-ff04525d3147b02e"
+        },
+        {
+          "url": "releases/15.0-beta-2-1c1f552371cced97--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "ae253c6e57263d1f6bc415bec924fba8f5434539529b77d31c65ae3bfc3dcc52",
+          "bytes": 1047856,
           "from": "15.0-beta-2-1c1f552371cced97"
         },
         {
-          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-3-339e25a4e865b114--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-3-339e25a4e865b114"
         },
         {
-          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-3-989387b733c6badb--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-3-989387b733c6badb"
         },
         {
-          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-4-2245920ec0cdd450--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-4-2245920ec0cdd450"
         },
         {
-          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-4-56f5d97241df4946--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-4-56f5d97241df4946"
         },
         {
-          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-4-b4c2144cf2a23376--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-4-b4c2144cf2a23376"
         },
         {
-          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-5-ed450d07f3882730--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-5-ed450d07f3882730"
         },
         {
-          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-6-c279eb31299a4e19--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-6-c279eb31299a4e19"
         },
         {
-          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-7-ba9143f0de358df2--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-7-ba9143f0de358df2"
         },
         {
-          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-7-e93b68fc275af191--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-7-e93b68fc275af191"
         },
         {
-          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-8-34bfab34756b6b4c--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-8-34bfab34756b6b4c"
         },
         {
-          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-8-f5486abad0e7a652--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-8-f5486abad0e7a652"
         },
         {
-          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "63a6a83d20589d39cdd0599e4dfafa688c1591b8ae21379fa4734c4e47a37261",
-          "bytes": 538070,
+          "url": "releases/15.0-beta-9-22469958f5e8bd36--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "6c5ef17b2d9d619cc3ae66e0dfe84b443b621b7f7e10d7315c0c2919175f99f1",
+          "bytes": 539849,
           "from": "15.0-beta-9-22469958f5e8bd36"
         },
         {
-          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-19-ff04525d3147b02e-spanish-lyrics-delta.zip",
-          "sha256": "92906d1b3228557a4f5947a2e9ba9b93baf33595c5e626ac018892643709c2de",
-          "bytes": 1058742,
+          "url": "releases/legacy-15.0-beta-1.1-2185981ac774--15.0-beta-20-507429ccb761f2af-spanish-lyrics-delta.zip",
+          "sha256": "1937b8792c67e782aae0813eae6a67f6becc8dd2c74dc07d79492f32b83140d9",
+          "bytes": 1060521,
           "from": "legacy-15.0-beta-1.1-2185981ac774"
         }
       ]

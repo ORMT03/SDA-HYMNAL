@@ -102,7 +102,7 @@ SONGS OF WORSHIP</credit-words>
       <attributes>
         <divisions>2</divisions>
         <key>
-          <fifths>-3</fifths>
+          <fifths>-4</fifths>
         </key>
         <time>
           <beats>2</beats>
@@ -936,7 +936,7 @@ SONGS OF WORSHIP</credit-words>
           <root-step>E</root-step>
           <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">major-seventh</kind>
+        <kind use-symbols="no">dominant</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -981,6 +981,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -992,6 +993,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
@@ -1082,7 +1084,7 @@ SONGS OF WORSHIP</credit-words>
           <root-step>B</root-step>
           <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">dominant</kind>
+        <kind use-symbols="no">minor-seventh</kind>
         <bass>
           <bass-step>A</bass-step>
           <bass-alter>-1</bass-alter>
@@ -1175,6 +1177,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -1610,6 +1613,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>2</duration>
@@ -2429,8 +2433,9 @@ SONGS OF WORSHIP</credit-words>
       <harmony placement="above" print-frame="no">
         <root>
           <root-step>D</root-step>
+          <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">diminished</kind>
+        <kind use-symbols="no">major</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -2460,6 +2465,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -2495,6 +2501,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -2506,6 +2513,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>5</octave>
         </pitch>
         <duration>2</duration>
@@ -2557,6 +2565,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2581,6 +2590,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -2605,6 +2615,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>2</duration>
@@ -2972,6 +2983,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -3088,7 +3100,7 @@ SONGS OF WORSHIP</credit-words>
           <root-step>B</root-step>
           <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">dominant</kind>
+        <kind use-symbols="no">minor-seventh</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -3132,6 +3144,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -3445,8 +3458,12 @@ SONGS OF WORSHIP</credit-words>
       <harmony placement="above" print-frame="no">
         <root>
           <root-step>D</root-step>
+          <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">diminished</kind>
+        <kind use-symbols="no">major</kind>
+        <bass>
+          <bass-step>F</bass-step>
+        </bass>
         <staff>1</staff>
       </harmony>
       <note>
@@ -3483,6 +3500,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -3522,6 +3540,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -3565,6 +3584,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -3604,6 +3624,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -4040,7 +4061,7 @@ SONGS OF WORSHIP</credit-words>
           <root-step>E</root-step>
           <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">major-seventh</kind>
+        <kind use-symbols="no">dominant</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -4077,6 +4098,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -4116,6 +4138,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -4159,6 +4182,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -4198,6 +4222,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -5115,8 +5140,12 @@ SONGS OF WORSHIP</credit-words>
       <harmony placement="above" print-frame="no">
         <root>
           <root-step>D</root-step>
+          <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">diminished</kind>
+        <kind use-symbols="no">major</kind>
+        <bass>
+          <bass-step>F</bass-step>
+        </bass>
         <staff>1</staff>
       </harmony>
       <note>
@@ -5153,6 +5182,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -5192,6 +5222,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -5235,6 +5266,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -5274,6 +5306,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -5916,8 +5949,9 @@ SONGS OF WORSHIP</credit-words>
       <harmony placement="above" print-frame="no">
         <root>
           <root-step>D</root-step>
+          <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">diminished</kind>
+        <kind use-symbols="no">major</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -5996,6 +6030,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>F</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -6025,6 +6060,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -6051,6 +6087,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -6077,6 +6114,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -6103,6 +6141,7 @@ SONGS OF WORSHIP</credit-words>
         <chord/>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>3</octave>
         </pitch>
         <duration>1</duration>
@@ -6142,7 +6181,7 @@ SONGS OF WORSHIP</credit-words>
           <root-step>E</root-step>
           <root-alter>-1</root-alter>
         </root>
-        <kind use-symbols="no">major</kind>
+        <kind use-symbols="no">dominant</kind>
         <staff>1</staff>
       </harmony>
       <note>
@@ -6193,6 +6232,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -6205,6 +6245,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
@@ -6367,6 +6408,7 @@ SONGS OF WORSHIP</credit-words>
       <note>
         <pitch>
           <step>D</step>
+          <alter>-1</alter>
           <octave>4</octave>
         </pitch>
         <duration>1</duration>
